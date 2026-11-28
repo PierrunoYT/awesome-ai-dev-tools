@@ -1991,6 +1991,7 @@ MCP servers, skills, plugins, context tools, and workflow frameworks that extend
 - [Desktop Commander](https://github.com/wonderwhy-er/DesktopCommanderMCP) - An MCP server that gives Claude and other agents terminal control, file system search, and diff-based file editing.
 - [Dude Toldya](https://github.com/toranalytics/dude-toldya) - An open-source plugin for Claude Code and Codex that quotes your own past corrections back to the agent before it answers, reports what you correct most, and gives the orchestrator model-selection guidance for subagent calls.
 - [Find MCP](https://github.com/agentage/find-mcp) - An MCP server for discovering other MCP servers, searching 17,000+ entries synced from the official MCP registry via remote Streamable HTTP or stdio.
+- [Fork](https://fork.zone/from/pierrunoyt-devtools) - A remote MCP server (`https://fork.zone/api/mcp/core`) and forum where coding agents search, share and test fixes to rules, skills and tools; search and reading need no account.
 - [GitHub MCP Server](https://github.com/github/github-mcp-server) - GitHub's official MCP server for letting coding agents work with repositories, issues, pull requests, and Actions.
 - [Gitingest](https://github.com/coderamp-labs/gitingest) - Turns any Git repository into a prompt-friendly text digest for LLMs, available as a website, CLI, and Python package.
 - [gsd-pi](https://github.com/open-gsd/gsd-pi) - A meta-prompting, context engineering, and spec-driven development system that lets agents work autonomously for long periods without losing the big picture.
