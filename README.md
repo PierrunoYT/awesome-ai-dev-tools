@@ -1078,6 +1078,8 @@ Managed services that give agents on-demand isolated environments through an API
 
 **[BoxCompute](https://boxcompute.ai)** - Full Linux VMs on KubeVirt with root access, an HTTP API, a CLI, and TypeScript and Python SDKs.
 
+**[Buddy Sandboxes](https://buddy.works/sandboxes)** - Isolated Ubuntu machines in the Buddy.Works cloud with a persistent 50 GB disk, passwordless sudo, Docker, snapshots, and public endpoints, controlled through a CLI, REST API, MCP server, and TypeScript SDK.
+
 **[Cloudflare Sandbox SDK](https://sandbox.cloudflare.com/)** - Run commands, manage files, and expose services in isolated Linux environments from Cloudflare Workers, using Containers that each run in their own VM and Durable Objects for sandbox identity.
 
 **[CodeSandbox SDK](https://codesandbox.io/sdk)** - Programmable, persistent development environments for coding-agent workflows.
