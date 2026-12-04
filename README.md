@@ -2161,6 +2161,7 @@ AI code review, test generation, QA, security scanning, documentation, debugging
 - [KushoAI](https://kusho.ai/) - An AI agent for comprehensive API testing, transforming Postman collections, OpenAPI specs, and curl commands into exhaustive test suites.
 - [Langfuse](https://github.com/langfuse/langfuse) - An open-source LLM engineering platform for tracing, prompt management, evaluations, and datasets.
 - [LangSmith](https://www.langchain.com/langsmith) - LangChain's platform for tracing, debugging, evaluating, and monitoring LLM applications and agents.
+- [LogBrew](https://logbrew.co/) - An error tracking and log management platform with a hosted MCP server and CLI, so coding agents can read a production issue with its stack trace, logs, and trace and find the cause of a bug.
 - [Mabl](https://www.mabl.com/) - An intelligent test automation platform with self-healing tests, designed to reduce test flakiness and maintenance effort.
 - [Matter AI](https://matterai.dev) - An open-source AI Code Reviewer designed to help engineering teams release code with confidence.
 - [Meticulous.ai](https://www.meticulous.ai/) - A platform for automatically generated and maintained end-to-end tests that evolve as your application changes.
