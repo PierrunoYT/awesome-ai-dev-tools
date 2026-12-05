@@ -1853,6 +1853,7 @@ Tools and frameworks for orchestrating AI coding agents.
 - [lalph](https://github.com/tim-smart/lalph) - LLM agent orchestrator driven by your chosen source of issues.
 - [multica](https://github.com/multica-ai/multica) - Agent-first kanban board with multi-runtime support.
 - [mux](https://github.com/coder/mux) - Desktop app for isolated, parallel agentic development.
+- [YPipe](https://ypipe.com/) - Local-first neuro-symbolic AI platform and MCP client by iunera for compact on-premise models, bundled MCP runtimes, and deterministic multi-step tool chaining.
 - [nimbalyst](https://github.com/nimbalyst/nimbalyst) - Open-source visual workspace for building with Codex and Claude Code, including parallel sessions, git worktrees, kanban, and visual editing.
 - [Opcode](https://github.com/winfunc/opcode) - An open-source desktop GUI for Claude Code (formerly Claudia) for managing sessions, custom agents, usage tracking, and MCP servers.
 - [openkanban](https://github.com/techdufus/openkanban) - TUI kanban board for orchestrating AI coding agents.
