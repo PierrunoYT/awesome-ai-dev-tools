@@ -2050,6 +2050,7 @@ Prompt-to-app and prompt-to-site builders, plus design-to-code and UI generators
 - [Dyad](https://www.dyad.sh/) - A local, open-source AI app builder for creating full-stack applications with model choice, code export, Supabase integration, and MCP support.
 - [e2b_Fragments](https://fragments.e2b.dev/) - A platform for building and deploying AI-powered applications with sandboxed environments.
 - [Emergent](https://emergent.sh/) - An agentic platform that builds and deploys full-stack web and mobile apps from natural language prompts.
+- [SpecStream](https://specstream.ai) - Live web data engine offering Web Search API ($1/1,000 fast), Extract API ($0.80/1,000), structured Deep Search, and hosted MCP server.
 - [Figma Make](https://www.figma.com/make/) - Figma's prompt-to-app tool for turning designs and prompts into interactive, code-backed prototypes and web apps.
 - [Firebase Studio](https://firebase.studio/) - Google's browser-based, agentic development environment for prototyping, building, and deploying full-stack AI apps with Gemini.
 - [Frontend AI](https://www.webcrumbs.org/frontend-ai) - An AI tool focused on creating prototypes and website designs.
