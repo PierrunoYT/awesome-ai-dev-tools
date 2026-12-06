@@ -715,7 +715,7 @@ This repository merges several formerly separate lists into one. Entries are alp
 
 **[mercury](https://github.com/Michaelliv/mercury)** - Personal AI assistant that lives where you chat. _(last commit 2026-03; archived)_
 
-**[Mercury CLI](https://github.com/Whq02/MercuryCLI)** - Terminal coding agent that runs parallel sessions and delegates to crewmates in isolated Git worktrees with file leases, using 22 model providers or local models.
+**[Mercury CLI](https://github.com/Whq02/MercuryCLI)** - Terminal coding agent that runs parallel sessions and delegates to crewmates in isolated Git worktrees with file leases, using 80+ model providers or local models.
 
 **[MetaClaw](https://github.com/aiming-lab/MetaClaw)** - Assistant that learns and evolves from conversation alone.
 
