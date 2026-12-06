@@ -2054,6 +2054,7 @@ Prompt-to-app and prompt-to-site builders, plus design-to-code and UI generators
 - [Firebase Studio](https://firebase.studio/) - Google's browser-based, agentic development environment for prototyping, building, and deploying full-stack AI apps with Gemini.
 - [Frontend AI](https://www.webcrumbs.org/frontend-ai) - An AI tool focused on creating prototypes and website designs.
 - [Frontly](https://fronty.com/) - A web tool that converts uploaded images into HTML and CSS code.
+- [Gab AI](https://gab.ai/docs/work) - Work agents for building websites, apps and games, with cloud and supported desktop coding workspaces.
 - [Galileo AI](https://www.usegalileo.ai/) - A text-to-UI platform for generating user interfaces from text prompts (currently waitlisted).
 - [GitHub Spark](https://githubnext.com/projects/github-spark/) - A platform for creating micro applications through natural language with instant deployment and AI integration.
 - [GitWit](https://gitwit.dev/) - A web-based editor for building ReactJS applications with AI assistance.
