@@ -2009,6 +2009,7 @@ MCP servers, skills, plugins, context tools, and workflow frameworks that extend
 - [SeaGOAT](https://kantord.github.io/SeaGOAT/latest/) - A local semantic codebase search tool that uses vector embeddings for context-aware code search.
 - [Serena](https://github.com/oraios/serena) - An open-source coding agent toolkit that gives LLMs semantic, LSP-based code retrieval and editing tools through MCP.
 - [sharable.link](https://sharable.link) - A free Claude skill that publishes HTML outputs to clean, shareable public URLs. One `/share` command turns dashboards, reports, and landing pages into links anyone can open — no account needed.
+- [SightRadar Face Recognition Skills](https://github.com/sightradar-hq/sightradar-skills) - MIT-licensed Agent Skills for Claude Code, Codex, Cursor, Gemini CLI and GitHub Copilot that call the SightRadar face recognition API to find a person's photos from one selfie, compare two faces, detect faces, bulk-index galleries and delete face data; the API is paid per photo with free starting credit.
 - [SkillHey](https://skillhey.com/) - Curated directory of agent skills for Claude Code, Codex, and Cursor, browsable by category in nine languages.
 - [Spec Kit](https://github.com/github/spec-kit) - GitHub's open-source toolkit for spec-driven development, guiding coding agents from specification to plan, tasks, and implementation.
 - [Stagehand](https://stagehand.dev/) - An open-source SDK from Browserbase for extracting data and interacting with websites using AI and code.
