@@ -2223,6 +2223,7 @@ SQL and database assistants, shell and Git helpers, agent-building frameworks, p
 - [Muster](https://github.com/oliveralerubio/muster) - Local-first Rust CLI, web UI, and stdio MCP server for syncing AI coding agent configurations, Agent Skills, MCP servers, and `age`-encrypted secrets across machines.
 - [OneCompiler](https://onecompiler.com/) - A free AI-powered online compiler supporting over 70 languages for writing, running, and sharing code.
 - [Open Agent API](https://github.com/jiangxingfan1-coder/Open-Agent-API) - Self-hosted Apache-2.0 gateway for using configured coding agents from existing SDK clients over HTTP, with separate permissions for starting runs and approving actions.
+- [Plainsay](https://plainsay.app) - MIT-licensed native macOS menu bar dictation app for Apple silicon with on-device WhisperKit and NVIDIA Parakeet TDT v3 transcription, plus optional BYOK OpenAI-compatible endpoints or local Ollama for text polishing.
 - [Potpie](https://potpie.ai) - An open-source platform for creating AI Agents for your codebase in minutes, with pre-built agents for Q&A, Testing, Debugging, and System Design.
 - [Shell GPT](https://github.com/TheR1D/shell_gpt) - A command-line productivity tool that uses LLMs to generate shell commands, code snippets, and answers from the terminal.
 - [Shell Whiz](https://github.com/beimzhan/shell-whiz) - A highly configurable CLI assistant for generating and explaining shell commands.
