@@ -2210,6 +2210,7 @@ SQL and database assistants, shell and Git helpers, agent-building frameworks, p
 - [CrewAI](https://crewai.com/) - A platform and framework for building, deploying, and managing multi-agent workflows with no-code tools, CLI support, and code-first APIs.
 - [database.build](https://database.build/) - An in-browser Postgres sandbox from Supabase where an AI assistant designs schemas, writes SQL, and generates migrations.
 - [Excellent for Mac](https://www.excellent.so/) - Native macOS app that reviews recorded activity from supported coding agents, shows supporting examples, and can ask the user's Claude Code or Codex to explain a finding.
+- [GetAPI](https://getapi.trade) - Independent hosted OpenAI- and Anthropic-compatible pay-as-you-go LLM API gateway for GPT, Claude, DeepSeek, and Grok behind one key, with per-key spending limits, usage logs, public status monitoring, and a no-signup dashboard demo.
 - [GitBrain](https://gitbrain.dev/) - A Git client that uses AI to simplify the Git workflow by splitting code changes, generating summaries, and writing commit messages.
 - [GitButler](https://gitbutler.com/) - A Git client that allows for simultaneous branches on top of existing workflows, with AI assistance for generating conventional commit messages.
 - [GitFluence](https://www.gitfluence.com/) - A web-based tool that uses AI to automatically generate Git commands from text descriptions.
