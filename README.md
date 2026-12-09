@@ -699,6 +699,8 @@ This repository merges several formerly separate lists into one. Entries are alp
 
 **[lorca](https://github.com/egoist/lorca)** - E2E-encrypted personal agent chat: create bots, talk 1:1 or in group chats, and let them hand work to each other. Rust CLI, native macOS client, and phone apps.
 
+**[lpm](https://lpm.cx/)** - Desktop app that runs Claude Code, Codex, Gemini CLI, Cursor CLI and OpenCode in a built-in terminal next to the project's dev servers, shows which agent is working or waiting for input, and gives each agent its own git worktree or project copy. macOS; Windows and Linux in beta. MIT.
+
 **[lucinate](https://github.com/lucinate-ai/lucinate)** - Terminal-native chat client for OpenClaw, Hermes, Ollama, and OpenAI-compatible providers, with cron management and session browsing.
 
 **[Machinist](https://github.com/owainlewis/machinist)** - Keeps coding agents working on a repository without making a human orchestrate every step from a terminal, pulling tasks from trusted ticket queues into isolated Codex workspaces.
