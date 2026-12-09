@@ -839,6 +839,8 @@ This repository merges several formerly separate lists into one. Entries are alp
 
 **[paperclip](https://github.com/paperclipai/paperclip)** - Self-hosted platform where agents wake on heartbeats to claim tickets, governed by org charts, budgets, and approval gates.
 
+**[ProPR](https://propr.dev/)** - Self-hosted tool that runs coding agents in parallel in separate Docker containers and Git worktrees, turns labeled GitHub issues into pull requests, and applies review follow-ups.
+
 **[pappardelle](https://github.com/chardigio/pappardelle)** - TUI that turns a description into a Linear, Jira, or beads issue, a git worktree, a PR, and a Claude Code session beside a companion pane, wired together in a 3-pane tmux layout.
 
 **[parallel-code](https://github.com/johannesjo/parallel-code)** - Desktop app running Claude Code, Codex, and Gemini CLI side by side in isolated worktrees, with a built-in diff viewer and one-click merge.
