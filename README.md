@@ -2195,6 +2195,7 @@ AI code review, test generation, QA, security scanning, documentation, debugging
 - [Tusk](https://usetusk.ai/) - An AI test generation tool that writes unit and integration tests for pull requests and catches edge cases before merge.
 - [What The Diff](https://whatthediff.ai/) - An AI-powered app that reviews pull request diffs and writes descriptive comments about the changes in plain English.
 - [ZeroPath](https://zeropath.com/) - An AI-native application security scanner that finds logic flaws, auth issues, and vulnerabilities, and generates patches.
+- [OLEG x402 Tools](https://x402.fored.id/) - 90+ pay-per-call DevSecOps, DNS/TLS, webhook security, JSON Schema, GitHub supply-chain & technical SEO audit endpoints over Base USDC HTTP 402 and Streamable HTTP MCP (`https://x402.fored.id/mcp`), plus a free 10s web security scan at [fored.id/audit](https://fored.id/audit).
 
 ### Other Developer Utilities
 
