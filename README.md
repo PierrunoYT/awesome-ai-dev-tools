@@ -945,6 +945,8 @@ This repository merges several formerly separate lists into one. Entries are alp
 
 **[supacode](https://github.com/supabitapp/supacode)** - Native macOS command center for worktree-per-agent development.
 
+**[Super Agent](https://super-agent.team/)** - Always-on agent that routes requests from web, phone, WeChat or Telegram to Claude Code or Codex workers on your own computers, reports back, and asks only for approvals such as file edits or commands.
+
 **[Superagent](https://github.com/pungme/superagent-desktop)** - macOS desktop app giving Claude Code and Codex a real browser to drive, an iOS Simulator to install and screenshot apps in, and a phone companion app for remote monitoring.
 
 **[SuperPlane](https://github.com/superplanehq/superplane)** - Coordinates coding agents, source control, CI, review, approvals and feedback to turn routine backlog issues into review-ready pull requests. Supports Claude, Cursor and OpenAI.
