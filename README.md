@@ -2146,6 +2146,7 @@ AI code review, test generation, QA, security scanning, documentation, debugging
 - [DevAssure](https://devassure.io/) - A code-aware autonomous testing agent that maps code changes to impacted tests and runs targeted validation from VS Code, Cursor, CLI, and CI workflows.
 - [DiffBlue Cover](https://www.diffblue.com/) - An AI-powered tool that autonomously writes Java unit tests by analyzing code and generating comprehensive test coverage.
 - [DocuWriter.ai](https://www.docuwriter.ai/) - An AI-powered web app for generating automated code and API documentation from source code files.
+- [ELI5 bot](https://eli5bot.com/) - A GitHub App that posts a plain-English explanation on each pull request, covering what it changes, what it decides and what needs human review, with every claim linked to its lines and updated on every push.
 - [Ellipsis](https://www.ellipsis.dev/) - An AI code review bot that reviews pull requests, catches bugs, and can implement requested changes directly on GitHub.
 - [Explain Code](https://explain.dev/) - An AI-powered tool for code explanation and documentation, making complex code easier to understand.
 - [Functionize](https://www.functionize.com/) - An intelligent testing platform that uses AI/ML for creating, executing, and maintaining automated functional tests, particularly for web applications.
