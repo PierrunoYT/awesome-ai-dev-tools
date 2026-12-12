@@ -2093,6 +2093,7 @@ Prompt-to-app and prompt-to-site builders, plus design-to-code and UI generators
 - [SoftGen AI](https://softgen.ai/) - An AI-powered software generation platform for building web applications.
 - [Softr](https://www.softr.io/ai-app-generator) - An AI app generator with mobile support.
 - [Srcbook](https://srcbook.com/) - A TypeScript-centric app development platform with an AI app builder and TypeScript notebook.
+- [Taskade Genesis](https://www.taskade.com/create) - An AI app builder that turns one prompt into a live, hosted web app with AI agents and automations, edits the app from chat, and offers a hosted MCP server.
 - [Tempo](https://www.tempolabs.ai/) - A WYSIWYG editor for React interfaces, likely leveraging AI for faster development.
 - [Trickle](https://trickle.so/) - An AI agentic canvas for vibe coding with built-in image and video generation, models, database, and design for building and launching apps and websites.
 - [Uizard](https://uizard.io/) - A multi-screen mockup generator and editor that creates designs from text prompts or by transforming screenshots/wireframes.
