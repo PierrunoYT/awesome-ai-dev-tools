@@ -2022,6 +2022,7 @@ MCP servers, skills, plugins, context tools, and workflow frameworks that extend
 - [Tree Ring Memory](https://github.com/TerminallyLazy/Tree-Ring-Memory) - Local-first memory lifecycle framework for AI coding agents with Rust CLI/TUI, SQLite/FTS recall, forgetting, audit, and adapter hooks.
 - [UI Verify](https://uiverify.ai/) - Visual testing for coding agents: the agent sees screenshot diffs of its UI changes over MCP, from your existing Storybook, Playwright or Vitest tests.
 - [usage](https://github.com/aqua5230/usage) - A macOS menu bar and Windows system tray app that monitors Claude Code, Codex, and Antigravity quota, with burn rate estimates and locally generated usage reports.
+- [USPS Mail MCP](https://github.com/FlicLabs/usps-mail-mcp) - Zero-API-key hosted Streamable HTTP (`https://mcpmails.com/mcp/physical`, 19 tools), zero-dependency stdio CLI, and MIT Agent Skill for sending real physical USPS First-Class letters ($2.49), Handwritten Letters with real Forever stamps ($5.99), Certified Mail with Electronic Return Receipt ($12.99), photo postcards ($1.99), self-mailers, and EDDM drops via Stripe Checkout or HTTP x402 Base USDC.
 - [workkit](https://github.com/ITW-Creative-Works/workkit) - Claude Code plugin that runs GitHub Issues as the work pipeline: each issue moves through labeled stages from spec to ship, worker subagents write code and tests while a verifier reviews the diff blind, and hooks block a commit until the full test suite passes.
 
 ### App and UI Builders
