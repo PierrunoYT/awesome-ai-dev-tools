@@ -387,7 +387,7 @@ This repository merges several formerly separate lists into one. Entries are alp
 
 **[agent-swarm](https://github.com/desplega-ai/agent-swarm)** - Self-hosted AI company operating system where a lead agent delegates goals to workers in isolated containers, with persistent memory, schedules, and review gates. Claude Code, Codex, pi, OpenCode, Cursor, Amp, Grok, Devin, and ACP agents.
 
-**[agentbox](https://github.com/madarco/agentbox)** - Gives each agent its own sandboxed VM — local Docker or cloud via Hetzner, Daytona, Vercel, or E2B — with sub-second checkpoint starts.
+**[agentbox](https://github.com/madarco/agentbox)** - Gives each agent its own isolated box: a container or VM on your Mac, your own server, or a cloud sandbox (Hetzner, DigitalOcean, Daytona, Vercel Sandbox, E2B), with your skills, memories and subscription.
 
 **[AgentBridge](https://github.com/raysonmeng/agent-bridge)** - Local MIT CLI that keeps Claude Code and Codex as live peers in one session for mid-turn review, task split, and quota-boundary handoff.
 
@@ -1812,7 +1812,7 @@ Tools and frameworks for orchestrating AI coding agents.
 
 - [1code](https://github.com/21st-dev/1code) - UI for Claude Code with local and remote agent execution.
 - [5dive](https://github.com/5dive-ai/5dive) - Run a company of named AI agents on a server you own, each with its own model, memory, and role. Agents share an org chart and backlog, hand work to each other, and escalate to a human over Telegram. Multi-runtime: Claude Code, Codex, Grok, Antigravity, and opencode.
-- [agentbox](https://github.com/madarco/agentbox) - Run multiple coding agents in parallel, each teleported into its own sandboxed box with local Docker or cloud VMs via Hetzner, Daytona, Vercel, or E2B. Works with Claude Code, Codex, and OpenCode.
+- [agentbox](https://github.com/madarco/agentbox) - Run Claude Code, Codex or any agent in parallel, in isolated boxes that work as you, with your skills, memories and subscription. On your Mac or in the cloud.
 - [agent-deck](https://github.com/asheshgoplani/agent-deck) - Terminal session manager for AI coding agents.
 - [agent-kanban](https://github.com/saltbo/agent-kanban) - Agent-first kanban board with leader-worker model, cryptographic agent identity, and multi-runtime support for Claude Code, Codex, and Gemini CLI.
 - [agent-manager](https://github.com/YoanWai/agent-manager) - Terminal UI that runs coding-agent CLIs side by side in persistent tmux sessions, with optional per-session git worktrees and diff review.
