@@ -439,6 +439,8 @@ This repository merges several formerly separate lists into one. Entries are alp
 
 **[antfarm](https://github.com/snarktank/antfarm)** - Build your agent team in OpenClaw with one command. _(last commit 2026-02)_
 
+**[aops](https://github.com/kapilnchauhan77/aops)** - Routes tasks across coding agent accounts, passes a progress note to the next CLI after an interruption and sends diffs to a separate agent for review.
+
 **[Aperant](https://github.com/AndyMik90/Aperant)** - Runs up to 12 agent terminals with a self-validating QA loop and automatic conflict resolution when merging back to main.
 
 **[Archon](https://github.com/coleam00/Archon)** - Harness builder for deterministic AI coding workflows, combining agent steps with scripts, validation gates, approvals, and isolated git worktrees. Claude Code, Codex, and more.
