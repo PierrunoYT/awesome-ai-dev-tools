@@ -713,7 +713,7 @@ This repository merges several formerly separate lists into one. Entries are alp
 
 **[megazord](https://github.com/Sh3rd3n/megazord)** - Claude Code framework for multi-agent coordination.
 
-**[Meldom](https://meldom.com/)** - Desktop app for macOS and Windows that runs Claude Code, Codex and OpenCode in parallel chats, each in its own git worktree, with phone apps to answer them. Closed source, paid.
+**[Meldom](https://meldom.com/)** - Desktop app for macOS and Windows that runs Claude Code, Codex and OpenCode in parallel chats, each optionally in its own git worktree, with phone apps to answer them. Closed source, paid.
 
 **[mercury](https://github.com/Michaelliv/mercury)** - Personal AI assistant that lives where you chat. _(last commit 2026-03; archived)_
 
