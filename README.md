@@ -2209,6 +2209,7 @@ AI code review, test generation, QA, security scanning, documentation, debugging
 
 SQL and database assistants, shell and Git helpers, agent-building frameworks, project management, and local model tools.
 
+- [Agent Cat](https://agentcat.app/) - Free macOS menu bar and Windows system tray app that displays local activity state, token and model usage, and provider-exposed quota information for OpenAI Codex, Anthropic Claude Code, Google Gemini CLI, and OpenCode.
 - [AI2SQL](https://www.ai2sql.io/) - An AI-powered SQL query builder that converts natural language descriptions into SQL queries and offers optimization.
 - [AI Code Convert](https://aicodeconvert.com/) - A web-based tool for translating code between programming languages using AI.
 - [AI Code Playground](https://aicodeplayground.com/) - A web-based tool for refactoring and improving code quality with AI assistance.
