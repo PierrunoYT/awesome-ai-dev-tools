@@ -311,7 +311,7 @@ This repository merges several formerly separate lists into one. Entries are alp
 
 **[talk-codebase](https://github.com/rsaryev/talk-codebase)** - A CLI chatbot that uses repository context with OpenAI or local LLMs.
 
-**[TheGitAI](https://thegit.ai/)** - Multimodal AI coding agent: CLI and desktop app with built-in IDE (Linux, macOS, Windows). Supports direct OS-level computer control (optional headless background screen on Linux/macOS), signed-in Chrome control via extension, and voice dictation; zero server storage of code, prompts, or sessions.
+**[TheGitAI](https://thegit.ai/)** - Multimodal AI coding agent: CLI and desktop app with built-in IDE (Linux, macOS, Windows). Supports direct OS-level computer control (optional headless background screen on Linux/macOS), signed-in Chrome control via extension, voice dictation, MCP, and skills; zero server storage of code, prompts, or sessions.
 
 **[Theia IDE](https://theia-ide.org/#theiaide)** - An extensible open-source IDE (web and desktop) with Theia Coder, an AI-powered coding agent that can browse workspaces, propose code changes, and automatically detect and fix issues, with Edit Mode and Agent Mode options.
 
