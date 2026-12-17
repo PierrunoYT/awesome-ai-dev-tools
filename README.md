@@ -1892,6 +1892,7 @@ Tools and frameworks for orchestrating AI coding agents.
 - [vibecraft](https://github.com/rayzhudev/vibecraft) - RTS-style workspace for managing AI coding agents.
 - [vibe-kanban](https://github.com/BloopAI/vibe-kanban) - Kanban board for managing AI coding agents.
 - [vibe-tree](https://github.com/sahithvibudhi/vibe-tree) - Vibe code with Claude in parallel git worktrees.
+- [YPipe](https://ypipe.com/) - Local-first neuro-symbolic AI platform and MCP client by iunera for compact on-premise models, bundled MCP runtimes, and deterministic multi-step tool chaining.
 - [yylo](https://github.com/yylo-dev/yylo) - CLI orchestrator that runs each coding-agent task in its own branch and worktree, with validation boundaries and a risk-based merge queue.
 
 #### Multi-Agent Swarms
