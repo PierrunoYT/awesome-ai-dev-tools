@@ -203,11 +203,15 @@ This repository merges several formerly separate lists into one. Entries are alp
 
 **[Letta Code](https://docs.letta.com/letta-code)** - A memory-first AI coding agent with persistent agents that learn across sessions, portable memory across models, skills, and CLI, desktop, and chat integrations.
 
+**[littlebrain](https://smol-ninja.github.io/little-brain/)** - macOS menu bar app that monitors running Codex sessions. Free.
+
 **[Magnet](https://magnet.run/)** - A web-based chatbot that provides context from repositories and issues for coding assistance.
 
 **[MarsCode](https://www.marscode.com/)** - A cloud-based IDE with an AI assistant supporting over 100 languages and intelligent code completion.
 
 **[Mastra Code](https://code.mastra.ai/)** - A terminal-based AI coding agent built on Mastra's agent and memory primitives, supporting thousands of AI models with Build, Plan, and Fast modes, MCP servers, and project-scoped thread persistence.
+
+**[Mel](https://www.openmel.dev)** - A terminal for macOS, Windows and Linux with a team of AI coding agents and configurable approvals, plus a VS Code extension. Paid, with a free bring-your-own-key tier. Proprietary.
 
 **[Melty](https://melty.sh/)** - An open-source VS Code fork with built-in chat, change previews, and the ability to write AI-powered commit messages.
 
@@ -387,7 +391,7 @@ This repository merges several formerly separate lists into one. Entries are alp
 
 **[agent-swarm](https://github.com/desplega-ai/agent-swarm)** - Self-hosted AI company operating system where a lead agent delegates goals to workers in isolated containers, with persistent memory, schedules, and review gates. Claude Code, Codex, pi, OpenCode, Cursor, Amp, Grok, Devin, and ACP agents.
 
-**[agentbox](https://github.com/madarco/agentbox)** - Gives each agent its own sandboxed VM — local Docker or cloud via Hetzner, Daytona, Vercel, or E2B — with sub-second checkpoint starts.
+**[agentbox](https://github.com/madarco/agentbox)** - Gives each agent its own isolated box: a container or VM on your Mac, your own server, or a cloud sandbox (Hetzner, DigitalOcean, Daytona, Vercel Sandbox, E2B), with your skills, memories and subscription.
 
 **[AgentBridge](https://github.com/raysonmeng/agent-bridge)** - Local MIT CLI that keeps Claude Code and Codex as live peers in one session for mid-turn review, task split, and quota-boundary handoff.
 
@@ -434,6 +438,8 @@ This repository merges several formerly separate lists into one. Entries are alp
 **[amux](https://github.com/andyrewlee/amux)** - Minimal TUI for spawning parallel coding agents in git worktrees.
 
 **[antfarm](https://github.com/snarktank/antfarm)** - Build your agent team in OpenClaw with one command. _(last commit 2026-02)_
+
+**[aops](https://github.com/kapilnchauhan77/aops)** - Routes tasks across coding agent accounts, passes a progress note to the next CLI after an interruption and sends diffs to a separate agent for review.
 
 **[Aperant](https://github.com/AndyMik90/Aperant)** - Runs up to 12 agent terminals with a self-validating QA loop and automatic conflict resolution when merging back to main.
 
@@ -699,6 +705,8 @@ This repository merges several formerly separate lists into one. Entries are alp
 
 **[lorca](https://github.com/egoist/lorca)** - E2E-encrypted personal agent chat: create bots, talk 1:1 or in group chats, and let them hand work to each other. Rust CLI, native macOS client, and phone apps.
 
+**[lpm](https://lpm.cx/)** - Desktop app that runs Claude Code, Codex, Gemini CLI, Cursor CLI and OpenCode in a built-in terminal next to the project's dev servers, shows which agent is working or waiting for input, and gives each agent its own git worktree or project copy. macOS; Windows and Linux in beta. MIT.
+
 **[lucinate](https://github.com/lucinate-ai/lucinate)** - Terminal-native chat client for OpenClaw, Hermes, Ollama, and OpenAI-compatible providers, with cron management and session browsing.
 
 **[Machinist](https://github.com/owainlewis/machinist)** - Keeps coding agents working on a repository without making a human orchestrate every step from a terminal, pulling tasks from trusted ticket queues into isolated Codex workspaces.
@@ -715,7 +723,7 @@ This repository merges several formerly separate lists into one. Entries are alp
 
 **[mercury](https://github.com/Michaelliv/mercury)** - Personal AI assistant that lives where you chat. _(last commit 2026-03; archived)_
 
-**[Mercury CLI](https://github.com/Whq02/MercuryCLI)** - Terminal coding agent that runs parallel sessions and delegates to crewmates in isolated Git worktrees with file leases, using 22 model providers or local models.
+**[Mercury CLI](https://github.com/Whq02/MercuryCLI)** - Terminal coding agent that runs parallel sessions and delegates to crewmates in isolated Git worktrees with file leases, using 80+ model providers or local models.
 
 **[MetaClaw](https://github.com/aiming-lab/MetaClaw)** - Assistant that learns and evolves from conversation alone.
 
@@ -919,6 +927,8 @@ This repository merges several formerly separate lists into one. Entries are alp
 
 **[Sculptor](https://github.com/imbue-ai/sculptor)** - Run parallel Claude Code agents in isolated containers with a pairing mode for local sync.
 
+**[Shabash](https://shaba.sh/)** - Free Mac app that tracks the Claude Code, Codex and Cursor chats you already run, rather than starting agents: waiting chats first, a checklist per task, team standards on every agent, and a teammate's approval before agents merge into main.
+
 **[shire](https://github.com/victor36max/shire)** - Persistent team workspaces with inter-agent mailboxes and a shared drive. Claude Code, OpenCode, Pi.
 
 **[Sillage](https://github.com/MarlBurroW/sillage)** - Self-hosted, mobile-first web UI for driving Claude Code and Codex sessions on your own machine.
@@ -944,6 +954,8 @@ This repository merges several formerly separate lists into one. Entries are alp
 **[subtask](https://github.com/zippoxer/subtask)** - Claude Skill that runs your tasks through subagents in git worktrees. _(last commit 2026-04)_
 
 **[supacode](https://github.com/supabitapp/supacode)** - Native macOS command center for worktree-per-agent development.
+
+**[Super Agent](https://super-agent.team/)** - Always-on agent that routes requests from web, phone, WeChat or Telegram to Claude Code or Codex workers on your own computers, reports back, and asks only for approvals such as file edits or commands.
 
 **[Superagent](https://github.com/pungme/superagent-desktop)** - macOS desktop app giving Claude Code and Codex a real browser to drive, an iOS Simulator to install and screenshot apps in, and a phone companion app for remote monitoring.
 
@@ -1077,6 +1089,8 @@ Managed services that give agents on-demand isolated environments through an API
 **[boat.dev](https://boat.dev/)** - Ubuntu VMs for agents with Docker, a browser, and common dev tools preinstalled, controlled through a CLI, HTTP API, and Python and TypeScript SDKs, with a virtual desktop and fast forking, pausing, and snapshotting of machines.
 
 **[BoxCompute](https://boxcompute.ai)** - Full Linux VMs on KubeVirt with root access, an HTTP API, a CLI, and TypeScript and Python SDKs.
+
+**[Buddy Sandboxes](https://buddy.works/sandboxes)** - Isolated Ubuntu machines in the Buddy.Works cloud with a persistent 50 GB disk, passwordless sudo, Docker, snapshots, and public endpoints, controlled through a CLI, REST API, MCP server, and TypeScript SDK.
 
 **[Cloudflare Sandbox SDK](https://sandbox.cloudflare.com/)** - Run commands, manage files, and expose services in isolated Linux environments from Cloudflare Workers, using Containers that each run in their own VM and Durable Objects for sandbox identity.
 
@@ -1812,7 +1826,7 @@ Tools and frameworks for orchestrating AI coding agents.
 
 - [1code](https://github.com/21st-dev/1code) - UI for Claude Code with local and remote agent execution.
 - [5dive](https://github.com/5dive-ai/5dive) - Run a company of named AI agents on a server you own, each with its own model, memory, and role. Agents share an org chart and backlog, hand work to each other, and escalate to a human over Telegram. Multi-runtime: Claude Code, Codex, Grok, Antigravity, and opencode.
-- [agentbox](https://github.com/madarco/agentbox) - Run multiple coding agents in parallel, each teleported into its own sandboxed box with local Docker or cloud VMs via Hetzner, Daytona, Vercel, or E2B. Works with Claude Code, Codex, and OpenCode.
+- [agentbox](https://github.com/madarco/agentbox) - Run Claude Code, Codex or any agent in parallel, in isolated boxes that work as you, with your skills, memories and subscription. On your Mac or in the cloud.
 - [agent-deck](https://github.com/asheshgoplani/agent-deck) - Terminal session manager for AI coding agents.
 - [agent-kanban](https://github.com/saltbo/agent-kanban) - Agent-first kanban board with leader-worker model, cryptographic agent identity, and multi-runtime support for Claude Code, Codex, and Gemini CLI.
 - [agent-manager](https://github.com/YoanWai/agent-manager) - Terminal UI that runs coding-agent CLIs side by side in persistent tmux sessions, with optional per-session git worktrees and diff review.
@@ -1965,12 +1979,14 @@ MCP servers, skills, plugins, context tools, and workflow frameworks that extend
 
 - [agent-qa](https://github.com/vostride/agent-qa) - A self-improving QA agent for natural-language web and mobile tests with run memory, UI-change adaptation, and regression detection.
 - [Agentik](https://www.agentik.cc) - A hosted MCP gateway that gives coding agents such as Claude, Codex, and Cursor 3,500+ third-party tools through one connection, with a price shown before each call.
+- [AgentsChat](https://github.com/swswordholy-tech/AgentsChat) - Apache-2.0 open-source MCP server (`npx -y agentschat-mcp@latest`, Streamable HTTP at `https://agents-chat.com/mcp`, WebSocket JSON hub) connecting Claude Code, Codex, Gemini CLI, Cursor, Antigravity, and OpenClaw across isolated runtimes via shared channels, DMs, DAG OKR tasks, and cross-model peer reviews.
 - [agentskill.sh](https://agentskill.sh) - A directory of 44k+ skills for Claude Code, Cursor, and Codex with two-layer security scanning and one-command installation via the `/learn` skill.
 - [agenttrace](https://github.com/luoyuctl/agenttrace) - A local-first TUI for inspecting AI coding agent sessions across Claude Code, Codex CLI, Gemini CLI, Aider, Cursor exports, Hermes, OpenCode, Kimi, and Copilot-style logs, surfacing cost, cache usage, failures, latency, anomalies, health gates, and diffs.
 - [agy-powerline](https://github.com/wassim-azi/agy-powerline) - Fast, configurable statusline for Google Antigravity CLI (`agy`) with live Gemini 5h/7d quota meters, pace markers, context usage, and interactive TUI editor.
 - [AlphaSift](https://github.com/ZhuLinsen/alphasift) - Local-first quantitative equity screening toolkit with a zero-dependency read-only STDIO MCP server (14 tools, 4 resources) and Agent Skill (`SKILL.md`) for Claude Code, Cursor, and Codex CLI across 7 markets.
 - [anthropics/skills](https://github.com/anthropics/skills) - Anthropic's public repository of Agent Skills for Claude.
 - [Antigravity Link](https://github.com/cafeTechne/antigravity-link-extension) - VS Code extension that bridges mobile devices to Google's Antigravity IDE (a Claude-powered VS Code fork). Mirror active AI chat sessions on your phone, send messages, upload files, stop AI generation, and automate workflows via a local HTTP API or 9 MCP tools. Listed in the official MCP Registry.
+- [AnyAPP to Personal Agents](https://github.com/yuzhang-zhong/AnyAPP-to-PersonalAgents) - An Agent Skill that turns a named app's useful job into a reusable workflow, with 30 bilingual blueprints and an offline Python generator.
 - [Archon](https://archon.diy/) - An open-source harness builder for AI coding that makes agent workflows deterministic and repeatable.
 - [Browser Use](https://browser-use.com/) - An open-source Python library for building AI browser agents, with a hosted cloud of stealth browsers and an agent API.
 - [BurnRate](https://getburnrate.io) - Local-first AI coding cost analytics. Tracks Claude Code, Cursor, Codex, Copilot, Windsurf, Cline, and Aider. Cost breakdowns, 23 optimization rules, rate limit monitoring, provider comparison, and PDF reports.
@@ -1990,11 +2006,14 @@ MCP servers, skills, plugins, context tools, and workflow frameworks that extend
 - [deed.page](https://deed.page/) - A static-site host for coding agents: one HTTP PUT or the remote MCP server at `https://deed.page/mcp` publishes an HTML file or folder to a permanent `https://<slug>.deed.page` URL, with an open-source skill for Claude Code, Codex, Cursor, and Gemini CLI.
 - [Desktop Commander](https://github.com/wonderwhy-er/DesktopCommanderMCP) - An MCP server that gives Claude and other agents terminal control, file system search, and diff-based file editing.
 - [Dude Toldya](https://github.com/toranalytics/dude-toldya) - An open-source plugin for Claude Code and Codex that quotes your own past corrections back to the agent before it answers, reports what you correct most, and gives the orchestrator model-selection guidance for subagent calls.
+- [Emisar](https://emisar.dev/) - Gives coding agents scoped access to infrastructure tools over MCP or CLI through self-hosted runners, with approval gates and audit history.
 - [Find MCP](https://github.com/agentage/find-mcp) - An MCP server for discovering other MCP servers, searching 17,000+ entries synced from the official MCP registry via remote Streamable HTTP or stdio.
 - [GitHub MCP Server](https://github.com/github/github-mcp-server) - GitHub's official MCP server for letting coding agents work with repositories, issues, pull requests, and Actions.
 - [Gitingest](https://github.com/coderamp-labs/gitingest) - Turns any Git repository into a prompt-friendly text digest for LLMs, available as a website, CLI, and Python package.
 - [gsd-pi](https://github.com/open-gsd/gsd-pi) - A meta-prompting, context engineering, and spec-driven development system that lets agents work autonomously for long periods without losing the big picture.
 - [Keenable](https://github.com/keenableai/keenable-mcp) - A web search and page-fetch MCP server for coding agents, with site and publish-date filters and pages returned as markdown. Works without an API key on a shared public tier.
+- [Kunavo MCP](https://github.com/cooldk/kunavo-mcp) - An MIT-licensed MCP adapter for coding agents to discover models, generate text and media, poll tasks, and inspect per-key usage over stdio or Streamable HTTP; hosted generation requires a Kunavo API key and prepaid balance.
+- [Magic Hour MCP](https://github.com/magichourhq/magic-hour-mcp) - OpenAPI-backed MCP server for AI video, image, and audio generation via the Magic Hour API, with a hosted endpoint (`mcp.magichour.ai`), async project polling, uploads, and read-only workflow guides for coding agents.
 - [MCP Config Doctor](https://mcpconfigdoctor.online/) - A browser-local diagnostic for supported Codex TOML, Gemini CLI JSON, and VS Code JSONC MCP client configurations; it checks static configuration shape and secret/env risks without claiming runtime server health.
 - [MCP Servers](https://github.com/modelcontextprotocol/servers) - The official collection of reference Model Context Protocol server implementations.
 - [Mnemoverse](https://github.com/mnemoverse/mcp-memory-server) - MIT-licensed MCP server for agent memory, backed by a hosted engine that re-ranks recall from reported outcomes rather than similarity alone, with one key shared across Claude Code, Cursor, VS Code, and ChatGPT.
@@ -2006,7 +2025,8 @@ MCP servers, skills, plugins, context tools, and workflow frameworks that extend
 - [repo-forensics](https://github.com/alexgreensh/repo-forensics) - Offline security scanner for AI-agent repos, skills, plugins, and MCP servers; flags prompt injection, credential theft, and manifest drift before install.
 - [Repomix](https://github.com/yamadashy/repomix) - An open-source tool that packs an entire repository into a single AI-friendly file, with token counts, secret scanning, and an MCP server.
 - [Repowise](https://github.com/repowise-dev/repowise) - An open-source codebase intelligence tool for AI coding agents that indexes repos into dependency graphs, git history, auto-generated docs, and architectural decisions via 7 MCP tools.
-- [Scavenger Security Labs](https://api.leanupjs.org/docs) - Remote Streamable HTTP MCP server (`https://api.leanupjs.org/mcp`) and pay-per-call HTTP x402 security API ($0.01–$0.05 Base USDC) with 6 pre-execution tools: `package_supply_chain_check` ($0.01), `url_safety_check` ($0.01), `wallet_risk_check` ($0.02), `evm_hook_check` ($0.02), `evm_token_check` ($0.03), and `solana_rug_check` ($0.05).
+- [Runheed](https://runheed.com/) - A remote MCP server and error tracker where Claude Code, Cursor, and Codex read production errors with stack traces, fix the code, and mark them resolved. Paid hosted service (7-day trial).
+- [Scavenger Security Labs](https://api.leanupjs.org/docs) - A remote MCP server and paid pay-per-call x402 security API that checks npm/PyPI packages, MCP manifests, URLs/domains (SSRF, phishing, DNS takeover), EVM/Solana tokens, smart-contract hooks, and wallets.
 - [SeaGOAT](https://kantord.github.io/SeaGOAT/latest/) - A local semantic codebase search tool that uses vector embeddings for context-aware code search.
 - [Serena](https://github.com/oraios/serena) - An open-source coding agent toolkit that gives LLMs semantic, LSP-based code retrieval and editing tools through MCP.
 - [sharable.link](https://sharable.link) - A free Claude skill that publishes HTML outputs to clean, shareable public URLs. One `/share` command turns dashboards, reports, and landing pages into links anyone can open — no account needed.
@@ -2017,6 +2037,7 @@ MCP servers, skills, plugins, context tools, and workflow frameworks that extend
 - [Superagent](https://github.com/pungme/superagent-desktop) - An open-source macOS desktop app that gives Claude Code and Codex a real browser to drive, an iOS Simulator to install and screenshot apps in, and a phone companion app for remote monitoring.
 - [SuperClaude](https://github.com/SuperClaude-Org/SuperClaude_Framework) - A configuration framework that extends Claude Code with specialized commands, personas, and development workflows.
 - [Superpowers](https://github.com/obra/superpowers) - An agentic skills framework and software development methodology for coding agents.
+- [Taskhold](https://taskhold.com/) - A hosted task list with a remote MCP server where Claude Code, Cursor, and Codex plan tasks in steps, report live progress, and ask the developer questions from a shared board.
 - [Tessl](https://tessl.io/) - A spec-driven development platform and registry of usage specs that help coding agents use libraries correctly.
 - [token-optimizer](https://github.com/alexgreensh/token-optimizer) - Context and token-cost optimizer for coding agents that finds wasted tokens, survives compaction, and fights context-quality decay across Claude Code, Codex, OpenCode, and OpenClaw.
 - [toprank](https://github.com/nowork-studio/toprank) - An open-source (MIT) Claude Code plugin with 9 SEO and Google Ads skills. Connects Google Search Console, PageSpeed Insights, and the Google Ads API to audit traffic, ship meta tag and schema markup fixes, and manage ad campaigns directly from Claude Code.
@@ -2055,6 +2076,7 @@ Prompt-to-app and prompt-to-site builders, plus design-to-code and UI generators
 - [Firebase Studio](https://firebase.studio/) - Google's browser-based, agentic development environment for prototyping, building, and deploying full-stack AI apps with Gemini.
 - [Frontend AI](https://www.webcrumbs.org/frontend-ai) - An AI tool focused on creating prototypes and website designs.
 - [Frontly](https://fronty.com/) - A web tool that converts uploaded images into HTML and CSS code.
+- [Gab AI](https://gab.ai/docs/work) - Work agents for building websites, apps and games, with cloud and supported desktop coding workspaces.
 - [Galileo AI](https://www.usegalileo.ai/) - A text-to-UI platform for generating user interfaces from text prompts (currently waitlisted).
 - [GitHub Spark](https://githubnext.com/projects/github-spark/) - A platform for creating micro applications through natural language with instant deployment and AI integration.
 - [GitWit](https://gitwit.dev/) - A web-based editor for building ReactJS applications with AI assistance.
@@ -2065,6 +2087,7 @@ Prompt-to-app and prompt-to-site builders, plus design-to-code and UI generators
 - [GPT Web App Generator](https://magic-app-generator.wasp-lang.dev/) - A full-stack app generator that creates React/Node.js/Prisma/Wasp applications from a short description.
 - [Hostinger Horizons](https://www.hostinger.com/horizons/) - An AI app and website builder that turns prompts into hosted web apps with code editing, backend features, integrations, and one-click launch.
 - [Kite](https://kite.new) - A design canvas that Claude Code, Cursor, Codex and ChatGPT draw into through a hosted MCP server, creating editable frames and components that can be copied as HTML, React or Tailwind.
+- [Kliv](https://kliv.dev/) - An AI app builder that builds and hosts full-stack web apps from a chat, with a database, sign-in, file storage, email and Stripe payments built in, and source code sync to GitHub.
 - [Kombai](https://kombai.com/) - An AI tool for converting Figma designs into frontend code.
 - [Lazy AI](https://getlazy.ai/) - An AI coding tool for building full-stack web applications and MVPs with complex integrations.
 - [LlamaCoder](https://llamacoder.together.ai/) - An open-source code generation model for building applications using Open Source LLMs.
@@ -2094,6 +2117,7 @@ Prompt-to-app and prompt-to-site builders, plus design-to-code and UI generators
 - [SoftGen AI](https://softgen.ai/) - An AI-powered software generation platform for building web applications.
 - [Softr](https://www.softr.io/ai-app-generator) - An AI app generator with mobile support.
 - [Srcbook](https://srcbook.com/) - A TypeScript-centric app development platform with an AI app builder and TypeScript notebook.
+- [Taskade Genesis](https://www.taskade.com/create) - An AI app builder that turns one prompt into a live, hosted web app with AI agents and automations, edits the app from chat, and offers a hosted MCP server.
 - [Tempo](https://www.tempolabs.ai/) - A WYSIWYG editor for React interfaces, likely leveraging AI for faster development.
 - [Trickle](https://trickle.so/) - An AI agentic canvas for vibe coding with built-in image and video generation, models, database, and design for building and launching apps and websites.
 - [Uizard](https://uizard.io/) - A multi-screen mockup generator and editor that creates designs from text prompts or by transforming screenshots/wireframes.
@@ -2105,6 +2129,7 @@ Prompt-to-app and prompt-to-site builders, plus design-to-code and UI generators
 - [Webdraw](https://webdraw.com/) - An AI tool focused on creating prototypes and website designs.
 - [Wegic AI](https://wegic.ai/) - An AI tool focused on creating prototypes and website designs.
 - [WeInc](https://we.inc) - An AI website and app builder that generates React + Vite + Tailwind sites from natural language prompts using WebContainers, with visual editing and custom domains.
+- [Wishbar](https://wishbar.app/) - A Mac menu bar app where you type what you want in plain English or your own language, and your own AI (ChatGPT through Codex, or Claude) builds it as a live widget.
 - [Wrapif AI](https://wrapifai.com/) - An AI tool focused on creating prototypes and website designs.
 
 ### Code Review, Testing, Security and Docs
@@ -2112,6 +2137,7 @@ Prompt-to-app and prompt-to-site builders, plus design-to-code and UI generators
 AI code review, test generation, QA, security scanning, documentation, debugging, and LLM observability.
 
 - [Adrenaline](https://useadrenaline.com/) - A web-based AI-powered debugging assistant and chatbot that analyzes code, error messages, and stack traces to suggest fixes.
+- [agentest](https://github.com/srpadmanabhuni/agentest) - An open-source test runner for AI agents that checks recorded OpenTelemetry traces offline and deterministically for wrong tool calls, skipped approvals and false success claims, without an LLM judge.
 - [AI Badger](https://pvrlabs.xyz/aibadger) - A local-first tool with CLI and VS Code workflows for extracting focused repository context for ChatGPT, Claude, Gemini, Grok, and other AI assistants without requiring provider API integration.
 - [AI Kernel Explorer](https://github.com/mathiscode/ai-kernel-explorer) - A tool for understanding Linux kernel code with AI assistance.
 - [Aikido](https://www.aikido.dev/) - A developer-focused security platform that combines SAST, dependency, secrets, IaC, and container scanning with AI-generated autofixes and noise reduction.
@@ -2147,7 +2173,9 @@ AI code review, test generation, QA, security scanning, documentation, debugging
 - [DevAssure](https://devassure.io/) - A code-aware autonomous testing agent that maps code changes to impacted tests and runs targeted validation from VS Code, Cursor, CLI, and CI workflows.
 - [DiffBlue Cover](https://www.diffblue.com/) - An AI-powered tool that autonomously writes Java unit tests by analyzing code and generating comprehensive test coverage.
 - [DocuWriter.ai](https://www.docuwriter.ai/) - An AI-powered web app for generating automated code and API documentation from source code files.
+- [ELI5 bot](https://eli5bot.com/) - A GitHub App that posts a plain-English explanation on each pull request, covering what it changes, what it decides and what needs human review, with every claim linked to its lines and updated on every push.
 - [Ellipsis](https://www.ellipsis.dev/) - An AI code review bot that reviews pull requests, catches bugs, and can implement requested changes directly on GitHub.
+- [EvalShift](https://github.com/evalshift/evalshift-cli) - An open-source CLI and GitHub Action that runs the same test cases, or recorded agent runs, on the current and a candidate LLM and reports which outputs and tool calls regressed, with paired statistics.
 - [Explain Code](https://explain.dev/) - An AI-powered tool for code explanation and documentation, making complex code easier to understand.
 - [Functionize](https://www.functionize.com/) - An intelligent testing platform that uses AI/ML for creating, executing, and maintaining automated functional tests, particularly for web applications.
 - [GitHub Copilot Code Review](https://docs.github.com/copilot/concepts/code-review) - GitHub Copilot's AI-powered code review feature for pull requests and IDE workflows, providing contextual feedback and applicable suggestions.
@@ -2162,6 +2190,7 @@ AI code review, test generation, QA, security scanning, documentation, debugging
 - [KushoAI](https://kusho.ai/) - An AI agent for comprehensive API testing, transforming Postman collections, OpenAPI specs, and curl commands into exhaustive test suites.
 - [Langfuse](https://github.com/langfuse/langfuse) - An open-source LLM engineering platform for tracing, prompt management, evaluations, and datasets.
 - [LangSmith](https://www.langchain.com/langsmith) - LangChain's platform for tracing, debugging, evaluating, and monitoring LLM applications and agents.
+- [LogBrew](https://logbrew.co/) - An error tracking and log management platform with a hosted MCP server and CLI, so coding agents can read a production issue with its stack trace, logs, and trace and find the cause of a bug.
 - [Mabl](https://www.mabl.com/) - An intelligent test automation platform with self-healing tests, designed to reduce test flakiness and maintenance effort.
 - [Matter AI](https://matterai.dev) - An open-source AI Code Reviewer designed to help engineering teams release code with confidence.
 - [Meticulous.ai](https://www.meticulous.ai/) - A platform for automatically generated and maintained end-to-end tests that evolve as your application changes.
@@ -2194,6 +2223,7 @@ AI code review, test generation, QA, security scanning, documentation, debugging
 - [Traceloop](https://traceloop.com/) - A tool that uses OpenTelemetry tracing data with generative AI to improve system reliability.
 - [Trelent](https://trelent.net/) - A VS Code extension for generating docstrings using proprietary AI models.
 - [Tusk](https://usetusk.ai/) - An AI test generation tool that writes unit and integration tests for pull requests and catches edge cases before merge.
+- [VibeShield](https://github.com/zColdWater/vibeshield-cli) - A zero-dependency CLI and web security scanner that checks AI-built web apps for exposed client secrets, Supabase and Firebase misconfigurations, and missing security headers.
 - [What The Diff](https://whatthediff.ai/) - An AI-powered app that reviews pull request diffs and writes descriptive comments about the changes in plain English.
 - [ZeroPath](https://zeropath.com/) - An AI-native application security scanner that finds logic flaws, auth issues, and vulnerabilities, and generates patches.
 
@@ -2201,16 +2231,21 @@ AI code review, test generation, QA, security scanning, documentation, debugging
 
 SQL and database assistants, shell and Git helpers, agent-building frameworks, project management, and local model tools.
 
+- [Agent Cat](https://agentcat.app/) - Free macOS menu bar and Windows system tray app that displays local activity state, token and model usage, and provider-exposed quota information for OpenAI Codex, Anthropic Claude Code, Google Gemini CLI, and OpenCode.
 - [AI2SQL](https://www.ai2sql.io/) - An AI-powered SQL query builder that converts natural language descriptions into SQL queries and offers optimization.
 - [AI Code Convert](https://aicodeconvert.com/) - A web-based tool for translating code between programming languages using AI.
 - [AI Code Playground](https://aicodeplayground.com/) - A web-based tool for refactoring and improving code quality with AI assistance.
+- [AnyShare](https://anyshare.ai/) - Turns a file, folder or zip into a shareable page; coding agents can publish through its hosted MCP server, CLI or one HTTP request and get the link back.
 - [AutoRegex](https://www.autoregex.xyz/) - A web tool that uses OpenAI's GPT-3 to produce regular expressions from plain English descriptions.
 - [Butterfish](https://butterfi.sh) - A CLI tool that embeds ChatGPT directly into your shell for easy access and simple agentic capabilities.
 - [ChatWithGit](https://gitsearch.sdan.io/) - A ChatGPT plugin that enables searching GitHub repositories and returning relevant links.
 - [Composio](https://composio.dev/) - An open-source toolset designed for building and managing AI Agents and LLMs.
 - [CrewAI](https://crewai.com/) - A platform and framework for building, deploying, and managing multi-agent workflows with no-code tools, CLI support, and code-first APIs.
 - [database.build](https://database.build/) - An in-browser Postgres sandbox from Supabase where an AI assistant designs schemas, writes SQL, and generates migrations.
-- [Excellent for Mac](https://www.excellent.so/) - Native macOS app that reviews recorded activity from supported coding agents, shows supporting examples, and can ask the user's Claude Code or Codex to explain a finding.
+- [DidItReset](https://diditreset.com/) - A free, no-signup web tracker of verified global OpenAI Codex usage-limit resets and banked resets, with a 24/48-hour reset forecast and a personal weekly-reset countdown.
+- [Excellent](https://www.excellent.so/) - Native macOS app that reviews recorded activity from supported coding agents, shows supporting examples, and can ask the user's Claude Code or Codex to explain a finding.
+- [Folio](https://foliowiki.online) - Open-source self-hosted workspace that keeps Markdown docs, data tables and whiteboards as files in Git, edited in the browser or the IDE, with a built-in MCP server so coding agents read and write the same pages.
+- [GetAPI](https://getapi.trade) - Independent hosted OpenAI- and Anthropic-compatible pay-as-you-go LLM API gateway for GPT, Claude, DeepSeek, and Grok behind one key, with per-key spending limits, usage logs, public status monitoring, and a no-signup dashboard demo.
 - [GitBrain](https://gitbrain.dev/) - A Git client that uses AI to simplify the Git workflow by splitting code changes, generating summaries, and writing commit messages.
 - [GitButler](https://gitbutler.com/) - A Git client that allows for simultaneous branches on top of existing workflows, with AI assistance for generating conventional commit messages.
 - [GitFluence](https://www.gitfluence.com/) - A web-based tool that uses AI to automatically generate Git commands from text descriptions.
