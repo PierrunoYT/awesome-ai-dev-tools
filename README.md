@@ -923,6 +923,8 @@ This repository merges several formerly separate lists into one. Entries are alp
 
 **[Sculptor](https://github.com/imbue-ai/sculptor)** - Run parallel Claude Code agents in isolated containers with a pairing mode for local sync.
 
+**[Shabash](https://shaba.sh/)** - Free Mac app that tracks the Claude Code, Codex and Cursor chats you already run, rather than starting agents: waiting chats first, a checklist per task, team standards on every agent, and a teammate's approval before agents merge into main.
+
 **[shire](https://github.com/victor36max/shire)** - Persistent team workspaces with inter-agent mailboxes and a shared drive. Claude Code, OpenCode, Pi.
 
 **[Sillage](https://github.com/MarlBurroW/sillage)** - Self-hosted, mobile-first web UI for driving Claude Code and Codex sessions on your own machine.
