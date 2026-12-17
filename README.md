@@ -2252,6 +2252,7 @@ SQL and database assistants, shell and Git helpers, agent-building frameworks, p
 - [LangGraph](https://www.langchain.com/langgraph) - LangChain's low-level orchestration framework and runtime for building reliable, controllable AI agents and agent workflows.
 - [Linear](https://linear.app/) - A project management tool with AI-powered features for issue tracking and automated task organization.
 - [LM Studio](https://lmstudio.ai/) - A desktop app for discovering and running local LLMs, with an OpenAI-compatible local server that coding agents can use.
+- [MeetNewAI API Cost Calculator](https://meetnewai.com/models/api-cost-calculator) - Estimate monthly LLM costs from request volume, input and output tokens, and cache hits. Export the calculation as Markdown.
 - [Microsoft AutoGen](https://microsoft.github.io/autogen/stable/) - A framework and Studio UI for building, prototyping, and orchestrating single-agent and multi-agent AI applications.
 - [Muster](https://github.com/oliveralerubio/muster) - Local-first Rust CLI, web UI, and stdio MCP server for syncing AI coding agent configurations, Agent Skills, MCP servers, and `age`-encrypted secrets across machines.
 - [OneCompiler](https://onecompiler.com/) - A free AI-powered online compiler supporting over 70 languages for writing, running, and sharing code.
