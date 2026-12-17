@@ -1648,6 +1648,8 @@ Memory layers, servers, and benchmarks for giving AI agents persistent memory. M
 
 **[causal-memory](https://github.com/JingxuanC/causal-memory)** - Local-first Rust MCP server (also CLI + PyO3 bindings) where the store is one SQLite file holding facts, temporal state, and typed decision→outcome edges (caused / enabled / prevented). Spreading activation runs both ways — `prevented` edges carry negative activation, a GABA analogue — alongside Hebbian co-occurrence, Q-value dynamics, write-time gating, and immutable SWR-style consolidation. Reproducible benchmark harnesses (CausalEval, LoCoMo, LongMemEval) live in-repo; Hermes Agent provider plugin included.
 
+**[ClickHouse Loom](https://github.com/ClickHouse/loom)** - Self-hosted memory server shared by a team's coding agents over MCP. Memories that name a function or file are linked to that code and flagged when it changes; also serves a code index and document search.
+
 **[deja-vu](https://github.com/vshulcz/deja-vu)** - No write path: indexes the session transcripts 34 coding agents already write locally (lexical by default; optional `deja embed` may send text to an external embedding API) and serves them to any of the others — including pre-install history, so no cold start. Read-side mechanisms: outcome-aware ranking (a session that ended in a fix outranks one that gave up), redaction at ingest, per-project trust policy, `forget`/`unforget`. LoCoMo/LongMemEval drivers in-repo.
 
 **[Engram](https://github.com/Gentleman-Programming/engram)** - Agent-agnostic Go binary — SQLite + FTS5, MCP/HTTP/CLI/TUI, explicit conflict handling. Deterministic lexical recall as a deliberate counter-position to embedding everything (cf. ReFind in [Retrieval & Recall](#retrieval--recall)).
