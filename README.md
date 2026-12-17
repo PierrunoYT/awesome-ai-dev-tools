@@ -2111,6 +2111,7 @@ Prompt-to-app and prompt-to-site builders, plus design-to-code and UI generators
 AI code review, test generation, QA, security scanning, documentation, debugging, and LLM observability.
 
 - [Adrenaline](https://useadrenaline.com/) - A web-based AI-powered debugging assistant and chatbot that analyzes code, error messages, and stack traces to suggest fixes.
+- [agentest](https://github.com/srpadmanabhuni/agentest) - An open-source test runner for AI agents that checks recorded OpenTelemetry traces offline and deterministically for wrong tool calls, skipped approvals and false success claims, without an LLM judge.
 - [AI Badger](https://pvrlabs.xyz/aibadger) - A local-first tool with CLI and VS Code workflows for extracting focused repository context for ChatGPT, Claude, Gemini, Grok, and other AI assistants without requiring provider API integration.
 - [AI Kernel Explorer](https://github.com/mathiscode/ai-kernel-explorer) - A tool for understanding Linux kernel code with AI assistance.
 - [Aikido](https://www.aikido.dev/) - A developer-focused security platform that combines SAST, dependency, secrets, IaC, and container scanning with AI-generated autofixes and noise reduction.
