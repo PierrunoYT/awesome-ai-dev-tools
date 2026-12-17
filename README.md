@@ -2243,6 +2243,7 @@ SQL and database assistants, shell and Git helpers, agent-building frameworks, p
 - [database.build](https://database.build/) - An in-browser Postgres sandbox from Supabase where an AI assistant designs schemas, writes SQL, and generates migrations.
 - [DidItReset](https://diditreset.com/) - A free, no-signup web tracker of verified global OpenAI Codex usage-limit resets and banked resets, with a 24/48-hour reset forecast and a personal weekly-reset countdown.
 - [Excellent](https://www.excellent.so/) - Native macOS app that reviews recorded activity from supported coding agents, shows supporting examples, and can ask the user's Claude Code or Codex to explain a finding.
+- [Folio](https://foliowiki.online) - Open-source self-hosted workspace that keeps Markdown docs, data tables and whiteboards as files in Git, edited in the browser or the IDE, with a built-in MCP server so coding agents read and write the same pages.
 - [GetAPI](https://getapi.trade) - Independent hosted OpenAI- and Anthropic-compatible pay-as-you-go LLM API gateway for GPT, Claude, DeepSeek, and Grok behind one key, with per-key spending limits, usage logs, public status monitoring, and a no-signup dashboard demo.
 - [GitBrain](https://gitbrain.dev/) - A Git client that uses AI to simplify the Git workflow by splitting code changes, generating summaries, and writing commit messages.
 - [GitButler](https://gitbutler.com/) - A Git client that allows for simultaneous branches on top of existing workflows, with AI assistance for generating conventional commit messages.
