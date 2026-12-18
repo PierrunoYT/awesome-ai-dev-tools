@@ -1967,6 +1967,7 @@ AI assistants that bridge to messaging platforms and other interfaces.
 - [openclaw](https://github.com/openclaw/openclaw) - Personal AI assistant.
 - [piclaw](https://github.com/rcarmo/piclaw) - Pi-based general-purpose agent.
 - [picoclaw](https://github.com/sipeed/picoclaw) - Ultra-efficient AI assistant.
+- [Praxi-Bot](https://github.com/emreocell/Praxi-Bot) - Local-first, open-source AI agent platform built with Rust and Tauri, with a desktop app, CLI and Telegram, permission checks enforced by a local daemon, and local or cloud models.
 - [rho](https://github.com/mikeyobrien/rho) - AI agent that stays running, remembers across sessions, and checks in on its own.
 - [rowboat](https://github.com/rowboatlabs/rowboat) - Open-source AI coworker with memory.
 - [takopi](https://github.com/banteg/takopi) - Telegram bridge for Codex, Claude Code, OpenCode, and Pi.
