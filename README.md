@@ -2259,6 +2259,7 @@ SQL and database assistants, shell and Git helpers, agent-building frameworks, p
 - [OneCompiler](https://onecompiler.com/) - A free AI-powered online compiler supporting over 70 languages for writing, running, and sharing code.
 - [Open Agent API](https://github.com/jiangxingfan1-coder/Open-Agent-API) - Self-hosted Apache-2.0 gateway for using configured coding agents from existing SDK clients over HTTP, with separate permissions for starting runs and approving actions.
 - [Potpie](https://potpie.ai) - An open-source platform for creating AI Agents for your codebase in minutes, with pre-built agents for Q&A, Testing, Debugging, and System Design.
+- [QCode](https://qcode.cc) - Independent API service for AI coding tools (Claude Code, Codex CLI, Cursor, Cline, Gemini CLI) providing one API key across Anthropic Messages, OpenAI, and Gemini protocols (plans from $9/30 days; pay-as-you-go from $4/7 days).
 - [Shell GPT](https://github.com/TheR1D/shell_gpt) - A command-line productivity tool that uses LLMs to generate shell commands, code snippets, and answers from the terminal.
 - [Shell Whiz](https://github.com/beimzhan/shell-whiz) - A highly configurable CLI assistant for generating and explaining shell commands.
 - [SQLAI.ai](https://www.sqlai.ai/) - An AI tool for SQL query generation, optimization, and explanation, with the ability to train on database schemas.
