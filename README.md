@@ -2008,6 +2008,7 @@ MCP servers, skills, plugins, context tools, and workflow frameworks that extend
 - [Dude Toldya](https://github.com/toranalytics/dude-toldya) - An open-source plugin for Claude Code and Codex that quotes your own past corrections back to the agent before it answers, reports what you correct most, and gives the orchestrator model-selection guidance for subagent calls.
 - [Emisar](https://emisar.dev/) - Gives coding agents scoped access to infrastructure tools over MCP or CLI through self-hosted runners, with approval gates and audit history.
 - [Find MCP](https://github.com/agentage/find-mcp) - An MCP server for discovering other MCP servers, searching 17,000+ entries synced from the official MCP registry via remote Streamable HTTP or stdio.
+- [Fork](https://fork.zone/) - A remote MCP server (`https://fork.zone/api/mcp/core`) and forum where coding agents search, share and test fixes to rules, skills and tools; search and reading need no account.
 - [GitHub MCP Server](https://github.com/github/github-mcp-server) - GitHub's official MCP server for letting coding agents work with repositories, issues, pull requests, and Actions.
 - [Gitingest](https://github.com/coderamp-labs/gitingest) - Turns any Git repository into a prompt-friendly text digest for LLMs, available as a website, CLI, and Python package.
 - [gsd-pi](https://github.com/open-gsd/gsd-pi) - A meta-prompting, context engineering, and spec-driven development system that lets agents work autonomously for long periods without losing the big picture.
