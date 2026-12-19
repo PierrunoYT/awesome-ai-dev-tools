@@ -1126,6 +1126,8 @@ Managed services that give agents on-demand isolated environments through an API
 
 **[OmniRun](https://omnirun.io)** - Firecracker microVM sandboxes with desktop GUI control, end-to-end encryption, and TypeScript and Python SDKs.
 
+**[PC Place](https://pc.place/?utm_source=awesome-ai-dev-tools&utm_campaign=vercel-sandbox-sdk)** - Always-on Linux VMs (KVM, own kernel) with a Chrome desktop a person can watch and take over, pause and resume that keeps memory and running processes, forks, public HTTPS ports, SSH, a REST API, CLI and MCP server, and E2B-, Daytona-, Vercel Sandbox- and Modal-compatible APIs (their SDKs work by changing environment variables).
+
 **[Runloop Devboxes](https://runloop.ai/)** - VM-isolated development environments for software-engineering agents, with Blueprints, disk snapshots, suspend and resume, network policies, and benchmarking infrastructure.
 
 **[Runtime](https://withruntime.com)** - Firecracker microVMs that pause and wake while keeping memory and processes, with snapshots, forks, and an MCP server.
