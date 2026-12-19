@@ -1792,6 +1792,8 @@ Memory layers, servers, and benchmarks for giving AI agents persistent memory. M
 
 **[ORANO](https://oranoai.com/)** - Consumer app that distills saved Reels, videos, articles, and PDFs into projects and memory facts that the user's agent reads over a read-only MCP server.
 
+**[Pairloom](https://pairloomai.com/)** - Hosted project context for Claude Code and Codex. Developers review and send agent-drafted handoffs with decisions, changed files, rejected approaches and next steps over MCP.
+
 **[past.dev](https://past.dev/)** - Temporal memory API: stores timestamped text with its source; recall returns facts current at a given time and what each replaced; REST and remote MCP.
 
 **[Perseus Vault (formerly Mimir)](https://perseus.observer/vault/)** - Local MCP memory server as a single Rust binary: SQLite FTS5 plus vector hybrid search, AES-256-GCM at rest; GitHub source repository not publicly accessible (2026-09).
