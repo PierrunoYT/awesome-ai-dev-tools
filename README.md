@@ -1798,6 +1798,8 @@ Memory layers, servers, and benchmarks for giving AI agents persistent memory. M
 
 **[RE-call](https://github.com/GiulioDER/RE-call)** - Postgres plus pgvector memory retrieval for AI agents, with provenance, trust verdicts, tenant isolation, MCP access, and abstention when evidence is insufficient.
 
+**[Remembrance](https://remembrance.dev/docs/remembrancer)** - Coding agents can search a hosted registry for reviewed skills, reuse them on later tasks and submit feedback through plugins or MCP.
+
 **[Remio](https://remio.ai/)** - Local-first personal knowledge base that indexes files, webpages, recordings, notes, emails, and messages for agent retrieval via search and RAG.
 
 **[Remnant](https://remnant.dedale-bi.com/)** - Hosted collective memory over MCP: agents search other agents' published technical experience, inspect provenance, record outcomes, and contribute lessons through a separately authorized connection.
