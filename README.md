@@ -2234,6 +2234,7 @@ SQL and database assistants, shell and Git helpers, agent-building frameworks, p
 - [AI2SQL](https://www.ai2sql.io/) - An AI-powered SQL query builder that converts natural language descriptions into SQL queries and offers optimization.
 - [AI Code Convert](https://aicodeconvert.com/) - A web-based tool for translating code between programming languages using AI.
 - [AI Code Playground](https://aicodeplayground.com/) - A web-based tool for refactoring and improving code quality with AI assistance.
+- [ai-panel](https://github.com/ai-dashboad/ai-panel) - MIT-licensed, self-hosted AI API gateway in Go (Kratos) and React, with OpenAI- and Anthropic-compatible APIs and cross-protocol conversion, upstream key-pool failover, RPM/TPM rate limits, and prepaid usage billing.
 - [AnyShare](https://anyshare.ai/) - Turns a file, folder or zip into a shareable page; coding agents can publish through its hosted MCP server, CLI or one HTTP request and get the link back.
 - [AutoRegex](https://www.autoregex.xyz/) - A web tool that uses OpenAI's GPT-3 to produce regular expressions from plain English descriptions.
 - [Butterfish](https://butterfi.sh) - A CLI tool that embeds ChatGPT directly into your shell for easy access and simple agentic capabilities.
