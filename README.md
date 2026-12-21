@@ -2113,6 +2113,7 @@ Prompt-to-app and prompt-to-site builders, plus design-to-code and UI generators
 - [Rork](https://rork.com/) - An AI app builder that generates native mobile apps with React Native and Expo from natural language prompts.
 - [Same](https://same.new/) - An AI app builder that clones existing websites or builds new full-stack web apps from prompts.
 - [Second.dev](https://www.second.dev/) - A platform for adding features to full-stack applications using AI.
+- [Seele AI](https://www.seeles.ai/) - Generate game code and assets from prompts, then playtest and revise the project in a browser.
 - [SoftGen AI](https://softgen.ai/) - An AI-powered software generation platform for building web applications.
 - [Softr](https://www.softr.io/ai-app-generator) - An AI app generator with mobile support.
 - [Srcbook](https://srcbook.com/) - A TypeScript-centric app development platform with an AI app builder and TypeScript notebook.
