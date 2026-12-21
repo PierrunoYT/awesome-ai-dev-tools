@@ -1708,6 +1708,8 @@ Memory layers, servers, and benchmarks for giving AI agents persistent memory. M
 
 **[memory-mcp (JamesANZ)](https://github.com/JamesANZ/memory-mcp)** - MCP memory for conversation logging, context-window caching, relevance scoring, and MongoDB storage.
 
+**[Memos MCP](https://memos.day/docs/integrations/mcp/)** - Personal notebook for thoughts, photos, and voice notes with a built-in 36-tool Streamable HTTP MCP endpoint for agent note search, capture, and tagging.
+
 **[OpenMemory MCP](https://mem0.dev/openmemory)** - Mem0’s local-only MCP server that centralizes cross-tool memory with a unified dashboard.
 
 **[Redis Agent Memory Server](https://github.com/redis/agent-memory-server)** - Redis-powered memory with REST + MCP, two-tier memory (session/long-term), configurable extraction, and pluggable vector backends.
