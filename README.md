@@ -329,6 +329,8 @@ This repository merges several formerly separate lists into one. Entries are alp
 
 **[Verdent](https://www.verdent.ai/)** - An agentic coding suite with parallel agents, plan mode, and bring-your-own-key support for VS Code, JetBrains, Mac, and Windows.
 
+**[Vesper](https://github.com/Kernel-Hunter/vesper)** - An open-source AI coding agent for the terminal with a desktop app, supporting 17 model providers and local models through Ollama, with approval prompts and undo.
+
 **[Void](https://voideditor.com/)** - An open-source AI-powered code editor with local model hosting support.
 
 **[Vorflux](https://vorflux.com/)** - Cloud agents that run the full software development lifecycle on dedicated machines and ship production code.
