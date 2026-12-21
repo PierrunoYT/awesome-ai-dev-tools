@@ -2251,6 +2251,7 @@ SQL and database assistants, shell and Git helpers, agent-building frameworks, p
 - [gptcomet](https://github.com/belingud/gptcomet) - An AI-powered CLI tool for generating commit messages and reviewing changes.
 - [GPT Migrate](https://github.com/0xpayne/gpt-migrate) - A CLI agent that can convert a full-stack application from one language or framework to another using GPT-4 with a large context window.
 - [Height](https://height.app/) - An intelligent project management tool with AI-powered features for automated task organization and issue tracking.
+- [Hopscotch](https://hopscotchlabs.ai/) - Hosted OpenAI-compatible LLM router for 500+ models behind one API key, addressed by pinned `provider/model` ids (for example `z-ai/glm-5.3`), with streaming, tool calling, and a per-key usage and limits endpoint.
 - [LangGraph](https://www.langchain.com/langgraph) - LangChain's low-level orchestration framework and runtime for building reliable, controllable AI agents and agent workflows.
 - [Linear](https://linear.app/) - A project management tool with AI-powered features for issue tracking and automated task organization.
 - [LM Studio](https://lmstudio.ai/) - A desktop app for discovering and running local LLMs, with an OpenAI-compatible local server that coding agents can use.
