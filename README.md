@@ -2027,6 +2027,7 @@ MCP servers, skills, plugins, context tools, and workflow frameworks that extend
 - [Repowise](https://github.com/repowise-dev/repowise) - An open-source codebase intelligence tool for AI coding agents that indexes repos into dependency graphs, git history, auto-generated docs, and architectural decisions via 7 MCP tools.
 - [Runheed](https://runheed.com/) - A remote MCP server and error tracker where Claude Code, Cursor, and Codex read production errors with stack traces, fix the code, and mark them resolved. Paid hosted service (7-day trial).
 - [SeaGOAT](https://kantord.github.io/SeaGOAT/latest/) - A local semantic codebase search tool that uses vector embeddings for context-aware code search.
+- [Seedream MCP](https://github.com/AceDataCloud/SeedreamMCP) - Lets coding agents split a reference image into positioned PNG layers for editable assets and retrieve the result by task ID. Image processing uses the metered Seedream API.
 - [Serena](https://github.com/oraios/serena) - An open-source coding agent toolkit that gives LLMs semantic, LSP-based code retrieval and editing tools through MCP.
 - [sharable.link](https://sharable.link) - A free Claude skill that publishes HTML outputs to clean, shareable public URLs. One `/share` command turns dashboards, reports, and landing pages into links anyone can open — no account needed.
 - [SkillHey](https://skillhey.com/) - Curated directory of agent skills for Claude Code, Codex, and Cursor, browsable by category in nine languages.
