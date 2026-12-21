@@ -2256,6 +2256,7 @@ SQL and database assistants, shell and Git helpers, agent-building frameworks, p
 - [LM Studio](https://lmstudio.ai/) - A desktop app for discovering and running local LLMs, with an OpenAI-compatible local server that coding agents can use.
 - [Microsoft AutoGen](https://microsoft.github.io/autogen/stable/) - A framework and Studio UI for building, prototyping, and orchestrating single-agent and multi-agent AI applications.
 - [Muster](https://github.com/oliveralerubio/muster) - Local-first Rust CLI, web UI, and stdio MCP server for syncing AI coding agent configurations, Agent Skills, MCP servers, and `age`-encrypted secrets across machines.
+- [NeoMundi Measurement MCP](https://github.com/neomundi-io/neomundi-measurement-mcp) - Local Codex plugin and MCP server for measuring AI responses and retrieving observations via the NeoMundi API.
 - [OneCompiler](https://onecompiler.com/) - A free AI-powered online compiler supporting over 70 languages for writing, running, and sharing code.
 - [Open Agent API](https://github.com/jiangxingfan1-coder/Open-Agent-API) - Self-hosted Apache-2.0 gateway for using configured coding agents from existing SDK clients over HTTP, with separate permissions for starting runs and approving actions.
 - [Potpie](https://potpie.ai) - An open-source platform for creating AI Agents for your codebase in minutes, with pre-built agents for Q&A, Testing, Debugging, and System Design.
