@@ -869,6 +869,8 @@ This repository merges several formerly separate lists into one. Entries are alp
 
 **[Prowl](https://github.com/onevcat/Prowl)** - Native macOS command center for running coding agents in parallel, with vertical tabs, a live canvas view of every running session, and a command palette. Claude Code, Codex, and more.
 
+**[PzzaCode](https://github.com/pzzaworks/pzza-code)** - Open-source macOS app that runs coding agents side by side in a grid of tmux-backed terminals that keep running when the app closes, with git worktree tasks, diff review, and remote devices over SSH. Claude Code, Codex, Gemini CLI, OpenCode, and 25 more.
+
 **[qm](https://github.com/yc-software/qm)** - Multiplayer harness where each teammate gets an isolated workspace to run agents independently, driven from Slack or the web.
 
 **[QwenPaw](https://github.com/agentscope-ai/QwenPaw)** - Personal assistant that deploys to your own machine or the cloud and plugs into multiple chat apps. Formerly CoPaw.
