@@ -69,6 +69,8 @@ This repository merges several formerly separate lists into one. Entries are alp
 
 **[ChatIDE](https://github.com/yagil/ChatIDE)** - A VSCode extension that allows you to chat with ChatGPT directly within the editor.
 
+**[claude-kk](https://claude.kk666.best)** - Desktop client by CLAUDECLUB that sets up the Claude Code environment in one click — install, sign in, and start coding without manual proxy, environment, or login configuration.
+
 **[Claude Code](https://code.claude.com/)** - Anthropic's official agentic CLI coding tool that runs in your terminal, understands your codebase, and executes multi-step tasks through natural language. Supports VS Code and JetBrains IDE integration, GitHub/GitLab workflows, MCP servers, and multi-agent orchestration.
 
 **[Cline](https://cline.bot/)** - A VS Code extension and open-source AI coding assistant, with Cline CLI for terminal-based interactive and headless workflows that can execute commands, manage files, interact with browsers, automate CI/CD, and support multiple AI models.
