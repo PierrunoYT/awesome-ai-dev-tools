@@ -2223,6 +2223,7 @@ AI code review, test generation, QA, security scanning, documentation, debugging
 - [Trelent](https://trelent.net/) - A VS Code extension for generating docstrings using proprietary AI models.
 - [Tusk](https://usetusk.ai/) - An AI test generation tool that writes unit and integration tests for pull requests and catches edge cases before merge.
 - [VibeShield](https://github.com/zColdWater/vibeshield-cli) - A zero-dependency CLI and web security scanner that checks AI-built web apps for exposed client secrets, Supabase and Firebase misconfigurations, and missing security headers.
+- [Voice Agent Benchmark Landscape](https://github.com/Sophon-LLC/voice-agent-benchmark-landscape) - Source-audited MIT/CC0 catalog and zero-dependency Node CLI covering 16 open voice-agent, speech-to-speech, turn-taking, and computer-use evaluation benchmarks with archived Zenodo DOI (`10.5281/zenodo.25570051`) and interactive explorer.
 - [What The Diff](https://whatthediff.ai/) - An AI-powered app that reviews pull request diffs and writes descriptive comments about the changes in plain English.
 - [ZeroPath](https://zeropath.com/) - An AI-native application security scanner that finds logic flaws, auth issues, and vulnerabilities, and generates patches.
 
