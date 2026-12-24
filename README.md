@@ -713,6 +713,8 @@ This repository merges several formerly separate lists into one. Entries are alp
 
 **[maestro-orchestrate](https://github.com/josstei/maestro-orchestrate)** - Multi-agent orchestration platform for Gemini CLI, Claude Code, Codex, and Qwen Code with specialist subagents, parallel execution, and persistent sessions.
 
+**[Mainplane](https://github.com/mainplane-ai/mainplane)** - Open source agent harness and multi-machine workspace: orchestrate bots with your own subscriptions, run them on your own machines, and access them on your desktop and mobile devices.
+
 **[Markus](https://github.com/markus-global/markus)** - The all-in-one AI workforce platform for building AI agent teams: role-based agents that coordinate, delegate tasks, and work toward a shared goal with persistent memory.
 
 **[MartinLoop](https://github.com/Keesan12/martin-loop)** - Caps spend, enforces policy, verifies output, and rolls back failures, leaving inspectable run receipts.
