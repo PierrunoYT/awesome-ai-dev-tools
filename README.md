@@ -1780,6 +1780,8 @@ Memory layers, servers, and benchmarks for giving AI agents persistent memory. M
 
 **[MemorySync](https://memorysync.io/)** - Hosted memory API for AI apps: stores, searches and deletes memories per end user via REST, Python and Node.js SDKs, or remote MCP server.
 
+**[Memory Cloud](https://github.com/DomiAi2026/memory-cloud)** - Hosted cloud memory layer shared by AI Agents such as Claude Code, Cursor and Codex through a stdio MCP server, CLI and host adapters; the hosted cloud service is closed source.
+
 **[Mnemosyne OS](https://mnemosyne-os.io/)** - Desktop memory app (Windows, macOS, Linux); watched folders feed separate vaults; vector and local BM25 search; MIT MCP server; BEAM 49.2% at 10M, self-reported.
 
 **[Monolithos](https://monolithos.ai/)** - Personal agent app (macOS, iOS, Windows); memory is a local Markdown vault; vendor servers route model calls; opt-in cloud copy enables read-only MCP recall.
