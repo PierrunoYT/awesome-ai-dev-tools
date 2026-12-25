@@ -1104,6 +1104,8 @@ Managed services that give agents on-demand isolated environments through an API
 
 **[Deno Sandboxes](https://docs.deno.com/sandboxes/)** - Sandboxes from Deno with millisecond boot times.
 
+**[Depot Sandboxes](https://depot.dev/docs/sandboxes/overview)** - Linux microVMs on x86-64 or ARM64 for running code, tests, and agents, with Docker inside the sandbox, file snapshots that restore into a new sandbox, and a Node.js SDK.
+
 **[E2B](https://e2b.dev/)** - Open-source Firecracker microVM sandboxes for coding, code-interpreter, and computer-use agents, with templates, memory and filesystem snapshots, pause and resume, and bring-your-own-cloud on its Enterprise plan.
 
 **[exe.dev](https://exe.dev/)** - Persistent Linux VMs with root access, Docker, and systemd, reachable over SSH or a browser interface, with a built-in web coding agent called Shelley.
