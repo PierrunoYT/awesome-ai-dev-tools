@@ -477,6 +477,8 @@ This repository merges several formerly separate lists into one. Entries are alp
 
 **[Calyx](https://github.com/yuuichieguchi/Calyx)** - Native macOS terminal built on libghostty with an approval inbox for permission prompts, a working/blocked/idle sidebar, and in-terminal diff review.
 
+**[Caprock](https://github.com/dspv/caprock)** - Desktop app that shows Claude Code, Codex, OpenCode, and other agent sessions from your linked computers in one window, including those started in your own terminal, with replies from a phone and cost per session, repository, and pull request.
+
 **[cashclaw](https://github.com/moltlaunch/cashclaw)** - An autonomous agent that takes work, does work, gets paid, and gets better at it. _(last commit 2026-03)_
 
 **[ccswarm](https://github.com/nwiizo/ccswarm)** - MIT-licensed Rust Sangha workflow engine for Claude Code and Codex planning, quorum assessment, parallel implementation, review, and fixes. Approval markers do not prove required checks; Codex readonly review currently uses workspace-write, replay re-executes, and undo only reports commits.
