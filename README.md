@@ -857,6 +857,8 @@ This repository merges several formerly separate lists into one. Entries are alp
 
 **[PersonalJarvis](https://github.com/PersonalJarvis/PersonalJarvis)** - Desktop voice and chat assistant for Windows, macOS, and Linux that runs CLI coding agents such as Claude Code, Codex, and Gemini CLI side by side in Git worktrees, with memory, scheduled routines, and any single model key or local models via Ollama.
 
+**[pi-n](https://github.com/zhexusun10/pi-n)** - Compiles a coding goal into a task graph, then runs Pi agents in independent sessions with Git workspace handoffs, optional peer review and bounded retries.
+
 **[picoclaw](https://github.com/sipeed/picoclaw)** - Tiny and fast assistant deployable anywhere.
 
 **[Podium ADE](https://github.com/madeinorbit/podium)** - Open-source workspace for taking ideas from conversation to coordinated work with coding agents. A shared task system lets them organize the effort while developers follow progress and change direction.
