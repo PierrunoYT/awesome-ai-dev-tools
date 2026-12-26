@@ -777,6 +777,8 @@ This repository merges several formerly separate lists into one. Entries are alp
 
 **[Okto Nexus](https://github.com/OktoLabsAI/okto-nexus)** - Elastic-2.0 local-first MCP coordination hub where agents get durable identities, messaging, single-winner handoff claims, and human-in-the-loop approval on risky actions.
 
+**[OmegaStar](https://github.com/itsfutsy/OmegaStar)** - Desktop app for building AI agents by describing who you'd hire and teaching them in conversation. It runs them on a schedule, saves what you teach as versioned skills, and holds blocked actions for your approval. Setup needs Claude Code, and agents can then run on Claude Code or Codex. AGPL-3.0, for macOS, Windows and Linux.
+
 **[omg.dev](https://github.com/BennyKok/omg.dev)** - Open-source parallel-agent harness: run coding agents on your own computer or a hosted one, controlled from a single web UI with a mobile client. Claude Code, Codex, Grok, Cursor, OpenCode, Copilot, Pi.
 
 **[omnigent](https://github.com/omnigent-ai/omnigent)** - Meta-harness running Claude Code, Codex, Cursor, OpenCode, Hermes, Pi, or custom YAML agents against swappable sandbox backends, with policy enforcement.
