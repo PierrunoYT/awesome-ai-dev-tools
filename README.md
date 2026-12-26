@@ -295,6 +295,8 @@ This repository merges several formerly separate lists into one. Entries are alp
 
 **[Rubberduck](https://github.com/rubberduck-ai/rubberduck-vscode)** - An open-source chat assistant for the Visual Studio Code sidebar.
 
+**[Seb AI](https://sebaioffical.lovable.app)** - Free AI chat assistant with S-series models including Coder and an API, no sign-up needed.
+
 **[Smol Developer](https://github.com/smol-ai/developer)** - A CLI agent that generates entire repositories from a prompt, using OpenAI and Anthropic.
 
 **[Sourcegraph Cody](https://sourcegraph.com/cody)** - An AI assistant with deep codebase understanding, offering chat, refactoring, and code generation with enterprise features.
