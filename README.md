@@ -859,6 +859,8 @@ This repository merges several formerly separate lists into one. Entries are alp
 
 **[picoclaw](https://github.com/sipeed/picoclaw)** - Tiny and fast assistant deployable anywhere.
 
+**[Plex AI](https://github.com/pnetcloud/plex-ai)** - Coordinates specialist subagents inside Codex, Claude Code and Google Antigravity using role-specific model profiles.
+
 **[Podium ADE](https://github.com/madeinorbit/podium)** - Open-source workspace for taking ideas from conversation to coordinated work with coding agents. A shared task system lets them organize the effort while developers follow progress and change direction.
 
 **[pohunek](https://github.com/zajca/pohunek)** - Per-machine Rust daemon that keeps agent sessions alive across disconnects, each in its own git worktree, marks them working, blocked, or idle, and has a JSON CLI so agents can drive other sessions, across machines over NetBird or Tailscale. Codex, Claude Code, and Hermes Agent.
