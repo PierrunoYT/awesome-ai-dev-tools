@@ -2225,6 +2225,7 @@ AI code review, test generation, QA, security scanning, documentation, debugging
 - [VibeShield](https://github.com/zColdWater/vibeshield-cli) - A zero-dependency CLI and web security scanner that checks AI-built web apps for exposed client secrets, Supabase and Firebase misconfigurations, and missing security headers.
 - [What The Diff](https://whatthediff.ai/) - An AI-powered app that reviews pull request diffs and writes descriptive comments about the changes in plain English.
 - [ZeroPath](https://zeropath.com/) - An AI-native application security scanner that finds logic flaws, auth issues, and vulnerabilities, and generates patches.
+- [Zipline](https://zipline.fast/) - Hosted GitHub Actions runners with a CLI that lets coding agents list failed CI runs, search the log of a job, rerun the failed jobs, and wait for the result.
 
 ### Other Developer Utilities
 
