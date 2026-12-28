@@ -1138,6 +1138,8 @@ Managed services that give agents on-demand isolated environments through an API
 
 **[Tensorlake](https://tensorlake.ai/)** - Sandboxes for running untrusted LLM-generated code, with snapshots, suspend and resume, fan-out to many parallel instances, CLI and Python and TypeScript SDKs, and on-premises or bring-your-own-cloud deployment.
 
+**[TestMu Embody](https://www.testmuai.com/embody/)** - Give your AI agent its own machine. Real iPhones and Android phones, Android emulators, Macs with the iOS Simulator, Linux desktops and cloud browsers (Chrome over CDP), through one hosted MCP server.
+
 **[Upstash Box](https://upstash.com/)** - Agent-oriented sandbox environments where the agent runs inside the sandbox.
 
 **[Vercel Sandbox](https://vercel.com/docs/sandbox)** - Firecracker microVM Linux environments with root access, JavaScript and Python SDKs, network policy control, and persistent filesystems by default.
