@@ -1258,6 +1258,8 @@ Tools that confine a coding agent running on your own machine.
 
 **[cage](https://github.com/pacificsky/cage)** - Runs coding agents in isolated Docker containers on macOS or Linux.
 
+**[Cantainer](https://github.com/cantainer/cantainer)** - Rootless, per-executable sandbox for agent tools and MCP servers, using Landlock and seccomp on Linux and experimental Seatbelt on macOS; signed OCI packages.
+
 **[cco](https://github.com/nikvdp/cco)** - Launcher that picks a local sandbox backend for coding agents.
 
 **[Chamber](https://github.com/cirruslabs/chamber)** - Runs Claude or Codex in ephemeral Tart-based macOS VMs.
