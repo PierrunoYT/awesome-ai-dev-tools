@@ -2193,6 +2193,7 @@ AI code review, test generation, QA, security scanning, documentation, debugging
 - [Mabl](https://www.mabl.com/) - An intelligent test automation platform with self-healing tests, designed to reduce test flakiness and maintenance effort.
 - [Matter AI](https://matterai.dev) - An open-source AI Code Reviewer designed to help engineering teams release code with confidence.
 - [Meticulous.ai](https://www.meticulous.ai/) - A platform for automatically generated and maintained end-to-end tests that evolve as your application changes.
+- [MiniPerf](https://github.com/MaxoPerf/miniperf) - An open-source CLI for API, browser, and load tests in YAML. A model compiles plain-English browser steps into a lock file that you review and replay.
 - [Mintlify](https://mintlify.com/) - An AI-powered documentation generation and maintenance platform for creating beautiful and functional documentation.
 - [Momentic](https://momentic.ai/) - An AI testing platform that writes, runs, and self-heals end-to-end tests from natural-language steps.
 - [New Relic](https://newrelic.com/) - A performance monitoring platform with intelligent alerting and AI-powered insights for application observability.
