@@ -2286,6 +2286,7 @@ AI code review, test generation, QA, security scanning, documentation, debugging
 - [QA Wolf](https://www.qawolf.com/) - An AI-assisted QA service that builds and maintains automated Playwright end-to-end test suites for web and mobile apps.
 - [Quack AI](https://www.quack-ai.com/) - A VS Code extension for adhering to project coding guidelines and enforcing standards.
 - [README-AI](https://github.com/eli64s/readme-ai) - An automated README.md file generator powered by large language model APIs.
+- [Rook](https://github.com/LambdaTest/rook) - A proprietary CLI that generates tests from an AI agent's code, runs them against the live agent, and statically scans agent settings, MCP definitions, hooks, and skills.
 - [Semgrep](https://semgrep.dev/) - A static analysis platform for code, dependencies, and secrets, with an AI assistant that triages findings and suggests fixes.
 - [Sentry AI Autofix](https://sentry.io/product/seer/) - A feature of the Sentry error tracking platform that uses AI to analyze production errors and suggest code patches.
 - [Snyk](https://snyk.io/) - A developer security platform that helps find and fix vulnerabilities in code, dependencies, and containers.
