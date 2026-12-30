@@ -1122,6 +1122,8 @@ Managed services that give agents on-demand isolated environments through an API
 
 **[CreateOS](https://createos.sh)** - MicroVMs with pause-to-snapshot, fork-based branching, and private overlay networking for multi-agent systems.
 
+**[Cubicle](https://cubicle.sh/)** - Full Linux VMs for agents, each with its own kernel, Docker, and nested KVM, controlled through a CLI, HTTP API, and TypeScript SDK, with memory-preserving pause, live forking, snapshots, and a virtual desktop.
+
 **[Daytona](https://www.daytona.io/)** - Programmable sandboxes that run as containers by default, with options for Linux and Windows VMs and GPUs, snapshots, shared persistent volumes, and Python, TypeScript, Ruby, Go, and Java SDKs.
 
 **[Deno Sandboxes](https://docs.deno.com/sandboxes/)** - Sandboxes from Deno with millisecond boot times.
