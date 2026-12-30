@@ -1258,6 +1258,8 @@ Open-source runtimes you operate on your own hardware or cloud.
 
 **[SmolVM](https://github.com/CelestoAI/SmolVM)** - Disposable VMs for agents on Firecracker, QEMU, or libkrun, with read-only host mounts by default, snapshots, egress controls, and a browser sandbox.
 
+**[virtax](https://github.com/boxd-sh/virtax)** - Source-available platform that runs KVM microVMs across your own servers, with snapshots and forks of running machines, live migration, storage, and per-machine egress rules.
+
 **[Wassette](https://github.com/microsoft/wassette)** - MCP server runtime that executes WebAssembly components with isolated tools.
 
 **[zapcode](https://github.com/TheUncharted/zapcode)** - Sandboxed TypeScript execution engine for AI tools.
