@@ -111,6 +111,8 @@ This repository merges several formerly separate lists into one. Entries are alp
 
 **[DevOpsGPT](https://github.com/kuafuai/DevOpsGPT)** - An AI-Driven Software Development Automation Solution.
 
+**[Duck](https://duckide.com/)** - A paid AI code editor for macOS where agents edit project files, ask clarifying questions, and click through a live preview to check the result. Works with OpenRouter models using your own key.
+
 **[Duckie](https://duckie.ai/)** - A web-based chat assistant designed for modifying GitHub repositories.
 
 **[EasyCode](https://www.easycode.ai/)** - A VS Code extension featuring GPT-4 powered chat for coding assistance.
