@@ -2296,6 +2296,7 @@ AI code review, test generation, QA, security scanning, documentation, debugging
 
 SQL and database assistants, shell and Git helpers, agent-building frameworks, project management, and local model tools.
 
+- [Actvt](https://actvt.io/?utm_source=github.com&utm_campaign=listing_awesome-ai-dev-tools) - A macOS menu-bar app that shows your Mac's CPU, GPU, memory and network next to the cost, tokens, plan limits and transcripts of your Claude Code, Codex and pi sessions, including ones on other machines over SSH. Runs on the Mac, with on-device PII detection.
 - [Agent Cat](https://agentcat.app/) - Free macOS menu bar and Windows system tray app that displays local activity state, token and model usage, and provider-exposed quota information for OpenAI Codex, Anthropic Claude Code, Google Gemini CLI, and OpenCode.
 - [agent-onboard](https://github.com/dingjiai/agent-onboard) - One-command installer and configurator for Codex CLI, Claude Code, and Antigravity CLI on Windows, macOS, and Linux; no WSL, admin rights, or preinstalled Node.js required, bring your own API key. MIT, no telemetry.
 - [AI2SQL](https://www.ai2sql.io/) - An AI-powered SQL query builder that converts natural language descriptions into SQL queries and offers optimization.
