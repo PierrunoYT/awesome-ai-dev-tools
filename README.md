@@ -2094,6 +2094,7 @@ MCP servers, skills, plugins, context tools, and workflow frameworks that extend
 - [UI Verify](https://uiverify.ai/) - Visual testing for coding agents: the agent sees screenshot diffs of its UI changes over MCP, from your existing Storybook, Playwright or Vitest tests.
 - [usage](https://github.com/aqua5230/usage) - A macOS menu bar and Windows system tray app that monitors Claude Code, Codex, and Antigravity quota, with burn rate estimates and locally generated usage reports.
 - [workkit](https://github.com/ITW-Creative-Works/workkit) - Claude Code plugin that runs GitHub Issues as the work pipeline: each issue moves through labeled stages from spec to ship, worker subagents write code and tests while a verifier reviews the diff blind, and hooks block a commit until the full test suite passes.
+- [Zumpo Docs MCP](https://docs.zumpo.io/mcp-server) - Read-only MCP server that lets coding agents search and retrieve social publishing API reference pages without workspace credentials.
 
 ### App and UI Builders
 
