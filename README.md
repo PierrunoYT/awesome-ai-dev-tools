@@ -2276,6 +2276,7 @@ AI code review, test generation, QA, security scanning, documentation, debugging
 - [Voice Agent Benchmark Landscape](https://github.com/Sophon-LLC/voice-agent-benchmark-landscape) - Source-audited MIT/CC0 catalog and zero-dependency Node CLI covering 16 open voice-agent, speech-to-speech, turn-taking, and computer-use evaluation benchmarks with archived Zenodo DOI (`10.5281/zenodo.25570051`) and interactive explorer.
 - [What The Diff](https://whatthediff.ai/) - An AI-powered app that reviews pull request diffs and writes descriptive comments about the changes in plain English.
 - [ZeroPath](https://zeropath.com/) - An AI-native application security scanner that finds logic flaws, auth issues, and vulnerabilities, and generates patches.
+- [Zipline](https://zipline.fast/) - Hosted GitHub Actions runners with a CLI that lets coding agents list failed CI runs, search the log of a job, rerun the failed jobs, and wait for the result.
 
 ### Other Developer Utilities
 
