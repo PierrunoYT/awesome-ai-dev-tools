@@ -2061,6 +2061,7 @@ MCP servers, skills, plugins, context tools, and workflow frameworks that extend
 - [repo-forensics](https://github.com/alexgreensh/repo-forensics) - Offline security scanner for AI-agent repos, skills, plugins, and MCP servers; flags prompt injection, credential theft, and manifest drift before install.
 - [Repomix](https://github.com/yamadashy/repomix) - An open-source tool that packs an entire repository into a single AI-friendly file, with token counts, secret scanning, and an MCP server.
 - [Repowise](https://github.com/repowise-dev/repowise) - An open-source codebase intelligence tool for AI coding agents that indexes repos into dependency graphs, git history, auto-generated docs, and architectural decisions via 7 MCP tools.
+- [RulesFile](https://rulesfile.com/) - A free browser-based generator for AGENTS.md, CLAUDE.md, Cursor .mdc rules, and Copilot instructions, with ready-made rules per tech stack and no sign-up.
 - [Runheed](https://runheed.com/) - A remote MCP server and error tracker where Claude Code, Cursor, and Codex read production errors with stack traces, fix the code, and mark them resolved. Paid hosted service (7-day trial).
 - [SeaGOAT](https://kantord.github.io/SeaGOAT/latest/) - A local semantic codebase search tool that uses vector embeddings for context-aware code search.
 - [Seedream MCP](https://github.com/AceDataCloud/SeedreamMCP) - Lets coding agents split a reference image into positioned PNG layers for editable assets and retrieve the result by task ID. Image processing uses the metered Seedream API.
