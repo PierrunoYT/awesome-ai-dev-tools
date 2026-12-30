@@ -479,11 +479,15 @@ This repository merges several formerly separate lists into one. Entries are alp
 
 **[Boxes.dev](https://boxes.dev/)** - Gives every Claude Code or Codex agent its own cloud computer on your existing subscription, with agents started from Slack or Linear and managed from desktop, phone, or terminal.
 
+**[Branchloom](https://github.com/mschr703/branchloom)** - Windows desktop workspace for planning coding tasks, running parallel Codex CLI and Claude Code sessions in optional Git worktrees, and reviewing diffs before integration. Source-available under PolyForm Noncommercial 1.0.0.
+
 **[Brow](https://github.com/efim0v/brow)** - GPL-3.0 macOS app for running parallel Claude Code sessions on a multi-repo project: its menu-bar Workspaces gives each feature one folder holding a git worktree of every chosen repository, all on one branch, and moves a session to another Claude account, while the MacBook notch shows every account's 5-hour and weekly limits. Requires macOS 26+ on Apple silicon.
 
 **[buzz](https://github.com/block/buzz)** - Agents are first-class members of shared channels on a Nostr relay you own, with their own keys and audit trails. Claude Code, Codex, Goose.
 
 **[Calyx](https://github.com/yuuichieguchi/Calyx)** - Native macOS terminal built on libghostty with an approval inbox for permission prompts, a working/blocked/idle sidebar, and in-terminal diff review.
+
+**[Cantori](https://victor-xiaoyu-ye.github.io/Cantori/en/)** - Desktop app that brings 2–8 existing coding agent sessions into one review, with independent responses or turn-by-turn discussion. Each agent retains its own context. Noncommercial use only.
 
 **[Caprock](https://github.com/dspv/caprock)** - Desktop app that shows Claude Code, Codex, OpenCode, and other agent sessions from your linked computers in one window, including those started in your own terminal, with replies from a phone and cost per session, repository, and pull request.
 
@@ -1050,6 +1054,8 @@ This repository merges several formerly separate lists into one. Entries are alp
 **[Volt](https://github.com/LeulAria/volt)** - Open-source agentic workspace on the VS Code core that runs agent chats side by side, each optionally in its own Git worktree, with subagents, hunk-level keep or undo of agent edits, and a Git checkpoint per turn. Claude Code, Codex, OpenCode, Cursor, Grok, Antigravity, Kimi, and any ACP agent, plus local models through Ollama.
 
 **[Waku](https://github.com/egoist/waku)** - Native macOS desktop app for working with local coding agents, keeping projects, sessions, and transcripts on your machine. Supports Amp, Claude Code, Codex CLI, Cursor CLI, Grok Build, OpenCode, and Pi.
+
+**[Warding](https://warding.dev/quickstart/)** - macOS app for having one coding agent review another's tracked changes and returning selected findings to the original session.
 
 **[wit](https://github.com/amaar-mc/wit)** - Locks individual functions rather than files via Tree-sitter, warning agents of conflicts before they write. _(last commit 2026-03)_
 
@@ -1676,6 +1682,8 @@ Memory layers, servers, and benchmarks for giving AI agents persistent memory. M
 
 **[agentmemory](https://github.com/rohitg00/agentmemory)** - Full lifecycle memory for coding agents: confidence scoring, decay and consolidation, knowledge graph, hybrid search, ~20 agent adapters. Headline ranking claims are self-reported.
 
+**[Augmem](https://github.com/augmentation-ai/augmem)** - Local Rust MCP memory server for saving project decisions and retrieving them across coding-agent sessions.
+
 **[Caura](https://github.com/caura-ai/caura)** - Governed shared memory for agent fleets: trust tiers, keystone policies, audit trails, multi-tenant scoping. The implementation counterpart to [Memory Trust & Integrity](#memory-trust--integrity) and [Multi-Agent Memory](#multi-agent-memory).
 
 **[causal-memory](https://github.com/JingxuanC/causal-memory)** - Local-first Rust MCP server (also CLI + PyO3 bindings) where the store is one SQLite file holding facts, temporal state, and typed decision→outcome edges (caused / enabled / prevented). Spreading activation runs both ways — `prevented` edges carry negative activation, a GABA analogue — alongside Hebbian co-occurrence, Q-value dynamics, write-time gating, and immutable SWR-style consolidation. Reproducible benchmark harnesses (CausalEval, LoCoMo, LongMemEval) live in-repo; Hermes Agent provider plugin included.
@@ -1689,6 +1697,8 @@ Memory layers, servers, and benchmarks for giving AI agents persistent memory. M
 **[Hyperconsciousness](https://github.com/louis030195/hyperconsciousness)** - Rust knowledge store with signed, encrypted append-only records and scoped, expiring grants for MCP access. Delegated grants cannot widen scope, add actions, or outlive their parent. Governance at the retrieval boundary; does not sandbox processes running as the owner. Developer alpha; no independent security audit.
 
 **[kgai](https://github.com/kgaidev/kgai)** - Append-only, content-addressed decision log for dev teams: every change is a new event that supersedes the prior one through an explicit link with a reason, rejected paths stay queryable (temporal versioning), recall returns only decisions in force. Deterministic graph projection, lexical recall with no embeddings, and per-writer shard sync over the team's own S3 bucket (no server). Repo-supplied config is gated behind an explicit trust approval (governance). Claude Code plugin plus a Go CLI.
+
+**[KYB](https://github.com/alex09x/kyb)** - Self-hosted memory for coding agents with versioned project notes, incident reports and tasks, accessible via CLI, HTTP and MCP.
 
 **[Lemmalog](https://github.com/JordyZomer/lemmalog)** - Memory as a deductive database: a Rust stratified-Datalog engine in which LLM-extracted base facts are bi-temporal and carry confidence × provenance semiring annotations. Rules derive closures, temporal projections, and contradiction candidates incrementally per turn; `why()` returns proof trees, retraction recomputes only dependents, and `what_if` runs hypotheticals with byte-identical restore. Ships as an MCP server.
 
@@ -1913,6 +1923,7 @@ Tools and frameworks for orchestrating AI coding agents.
 - [Opcode](https://github.com/winfunc/opcode) - An open-source desktop GUI for Claude Code (formerly Claudia) for managing sessions, custom agents, usage tracking, and MCP servers.
 - [openkanban](https://github.com/techdufus/openkanban) - TUI kanban board for orchestrating AI coding agents.
 - [Open Walnut](https://github.com/EvanZhang008/open-walnut) - Self-hosted web console for Claude Code on your laptop and remote dev boxes, with a daemon per machine that keeps sessions running when SSH drops, one page for every session, and a per-session diff.
+- [Operon](https://operon.chatcode.top/) - macOS app for running coding agents in separate Git worktrees and reviewing their changes from one task board.
 - [Orbi](https://github.com/orbi-build/orbi) - Takes labeled GitHub issues to reviewed pull requests in isolated worktrees, merges only reviewed changes, and cuts tagged releases.
 - [Orca](https://github.com/stablyai/orca) - IDE for running multiple CLI coding agents side-by-side across isolated git worktrees.
 - [outsourcerer](https://github.com/alexgreensh/outsourcerer) - Delegate coding grunt-work to other harnesses and models while your main session stays the orchestrator.
@@ -2062,6 +2073,7 @@ MCP servers, skills, plugins, context tools, and workflow frameworks that extend
 - [Fork](https://fork.zone/) - A remote MCP server (`https://fork.zone/api/mcp/core`) and forum where coding agents search, share and test fixes to rules, skills and tools; search and reading need no account.
 - [GitHub MCP Server](https://github.com/github/github-mcp-server) - GitHub's official MCP server for letting coding agents work with repositories, issues, pull requests, and Actions.
 - [Gitingest](https://github.com/coderamp-labs/gitingest) - Turns any Git repository into a prompt-friendly text digest for LLMs, available as a website, CLI, and Python package.
+- [Gradually AI Benchmarks](https://mcp.gradually.ai/) - Query the Gradually coding leaderboard from an MCP client and compare the same models by overall Meta-Score.
 - [gsd-pi](https://github.com/open-gsd/gsd-pi) - A meta-prompting, context engineering, and spec-driven development system that lets agents work autonomously for long periods without losing the big picture.
 - [Hatcher Relay](https://github.com/HatcherLabs/hatcher-relay) - Select messages from a local coding session and preview a handoff with source references for another agent, including Claude Code and Codex.
 - [Keenable](https://github.com/keenableai/keenable-mcp) - A web search and page-fetch MCP server for coding agents, with site and publish-date filters and pages returned as markdown. Works without an API key on a shared public tier.
@@ -2126,6 +2138,7 @@ Prompt-to-app and prompt-to-site builders, plus design-to-code and UI generators
 - [DemoGPT](https://github.com/melih-unsal/DemoGPT) - An auto Gen-AI App Generator powered by Llama 2 for building applications.
 - [DESIGN:OS Studio](https://github.com/jangtrinh/design-os-studio) - A source-available (PolyForm Shield) desktop design studio where Claude Code, Codex or Gemini CLI edit .fig files through 39 MCP tools and generate React, Tailwind or SwiftUI code.
 - [DiagramGPT](https://www.eraser.io/diagramgpt) - A free AI-based web app that converts schemas, infrastructure definitions, code snippets, or plain language into various diagrams.
+- [Drento](https://drento.app/) - Generates editable web and mobile interface designs from a brief, with HTML and CSS export on paid plans.
 - [Dyad](https://www.dyad.sh/) - A local, open-source AI app builder for creating full-stack applications with model choice, code export, Supabase integration, and MCP support.
 - [e2b_Fragments](https://fragments.e2b.dev/) - A platform for building and deploying AI-powered applications with sandboxed environments.
 - [Emergent](https://emergent.sh/) - An agentic platform that builds and deploys full-stack web and mobile apps from natural language prompts.
@@ -2255,6 +2268,7 @@ AI code review, test generation, QA, security scanning, documentation, debugging
 - [LogBrew](https://logbrew.co/) - An error tracking and log management platform with a hosted MCP server and CLI, so coding agents can read a production issue with its stack trace, logs, and trace and find the cause of a bug.
 - [Mabl](https://www.mabl.com/) - An intelligent test automation platform with self-healing tests, designed to reduce test flakiness and maintenance effort.
 - [Matter AI](https://matterai.dev) - An open-source AI Code Reviewer designed to help engineering teams release code with confidence.
+- [Mergestorm](https://mergestorm.ai/ai-code-review) - Reviews GitHub pull requests with Vortex, which posts inline comments and a check on each push.
 - [Meticulous.ai](https://www.meticulous.ai/) - A platform for automatically generated and maintained end-to-end tests that evolve as your application changes.
 - [MiniPerf](https://github.com/MaxoPerf/miniperf) - An open-source CLI for API, browser, and load tests in YAML. A model compiles plain-English browser steps into a lock file that you review and replay.
 - [Mintlify](https://mintlify.com/) - An AI-powered documentation generation and maintenance platform for creating beautiful and functional documentation.
@@ -2297,6 +2311,7 @@ AI code review, test generation, QA, security scanning, documentation, debugging
 SQL and database assistants, shell and Git helpers, agent-building frameworks, project management, and local model tools.
 
 - [Agent Cat](https://agentcat.app/) - Free macOS menu bar and Windows system tray app that displays local activity state, token and model usage, and provider-exposed quota information for OpenAI Codex, Anthropic Claude Code, Google Gemini CLI, and OpenCode.
+- [Agent Kanban for Codex](https://github.com/nickfast2025/agent-kanban) - Connects selected turns about one topic across Codex chats and suggests when to raise, lower or keep reasoning effort.
 - [agent-onboard](https://github.com/dingjiai/agent-onboard) - One-command installer and configurator for Codex CLI, Claude Code, and Antigravity CLI on Windows, macOS, and Linux; no WSL, admin rights, or preinstalled Node.js required, bring your own API key. MIT, no telemetry.
 - [AI2SQL](https://www.ai2sql.io/) - An AI-powered SQL query builder that converts natural language descriptions into SQL queries and offers optimization.
 - [AI Code Convert](https://aicodeconvert.com/) - A web-based tool for translating code between programming languages using AI.
