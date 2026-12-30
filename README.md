@@ -2025,6 +2025,7 @@ MCP servers, skills, plugins, context tools, and workflow frameworks that extend
 - [anthropics/skills](https://github.com/anthropics/skills) - Anthropic's public repository of Agent Skills for Claude.
 - [Antigravity Link](https://github.com/cafeTechne/antigravity-link-extension) - VS Code extension that bridges mobile devices to Google's Antigravity IDE (a Claude-powered VS Code fork). Mirror active AI chat sessions on your phone, send messages, upload files, stop AI generation, and automate workflows via a local HTTP API or 9 MCP tools. Listed in the official MCP Registry.
 - [AnyAPP to Personal Agents](https://github.com/yuzhang-zhong/AnyAPP-to-PersonalAgents) - An Agent Skill that turns a named app's useful job into a reusable workflow, with 30 bilingual blueprints and an offline Python generator.
+- [APIMaster MCP](https://github.com/apimaster-ai/apimaster-mcp) - Lets a coding agent generate images and short videos for a project, then check render status by task ID.
 - [Archon](https://archon.diy/) - An open-source harness builder for AI coding that makes agent workflows deterministic and repeatable.
 - [AssetFeed](https://github.com/assetfeed/claude-plugins) - Claude Code plugin with an AI text check skill for English text, an image OCR skill and the AssetFeed MCP server; uses an AssetFeed API key.
 - [Browser Use](https://browser-use.com/) - An open-source Python library for building AI browser agents, with a hosted cloud of stealth browsers and an agent API.
