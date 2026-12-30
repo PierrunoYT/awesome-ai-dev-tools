@@ -1694,6 +1694,8 @@ Memory layers, servers, and benchmarks for giving AI agents persistent memory. M
 
 **[Nocturne Memory](https://github.com/Dataojitori/nocturne_memory)** - Rollbackable, visually inspectable graph memory server for MCP agents — edits are reversible operations, not blind writes. The practical counterpart to MemTX/ChronoMem-style recovery.
 
+**[QuoteMem](https://github.com/QuoteMem/QuoteMem)** - Local memory service for coding agents that returns source quotes with recalled facts and keeps earlier versions after updates.
+
 **[recall](https://github.com/fainir/recall)** - Reads and writes Claude Code's auto memory (Markdown files with wiki-links) over MCP or from code, so Codex, Cursor and other agents share the same memory. Zero dependencies.
 
 **[ReMynd MCP](https://github.com/move37-com/remynd-mcp)** - Local photographic memory MCP server and CLI for Claude Code, Codex, and MCP clients — search screen history, recent context, and local call transcripts on macOS and Windows.
