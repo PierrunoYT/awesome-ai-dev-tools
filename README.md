@@ -2225,6 +2225,7 @@ AI code review, test generation, QA, security scanning, documentation, debugging
 - [Blinky Debugging Agent](https://github.com/seahyinghang8/blinky) - A debugging agent for VS Code that helps identify and fix backend errors, inspired by SWE-agent.
 - [Braintrust](https://www.braintrust.dev/) - A platform for evaluating, logging, and monitoring LLM applications, with prompt playgrounds, datasets, and CI-friendly evals.
 - [Buildkite](https://buildkite.com/) - A build automation platform with AI-enhanced pipeline optimization features.
+- [Byheart](https://github.com/pzzaworks/byheart) - An open-source Rust CLI that gives coding agents the API of the installed npm packages, Rust crates, Python packages and Go modules, and checks the code they wrote against those installed versions.
 - [Callstack.ai Code Reviewer](https://callstack.ai/code-reviewer) - An AI-powered PR reviewer for GitHub, designed to identify bugs, security issues, and performance bottlenecks.
 - [Checksum AI](https://checksum.ai/) - An end-to-end autonomous QA automation agent that generates CI/CD ready Playwright tests directly to the repository.
 - [Codacy](https://www.codacy.com/) - An automated code quality and performance analysis platform that integrates with Git repositories.
@@ -2350,6 +2351,8 @@ SQL and database assistants, shell and Git helpers, agent-building frameworks, p
 - [SuperAGI](https://superagi.com/) - An open-source platform for building and managing LLM-based agents.
 - [TEXT2SQL.AI](https://www.text2sql.ai/) - An AI tool for SQL query translation and explanation.
 - [TinyTools](https://tinytools-smoky.vercel.app/) - A collection of free browser-based developer utilities including an AI Cost Calculator for comparing LLM pricing, an AI Robots.txt Generator for LLM crawlers, an AI Content Disclosure Generator (EU AI Act Article 50 compliant), an AI Background Remover that runs locally via WebAssembly, plus OG image, favicon, color palette, and SEO meta tag generators. No signup, open source.
+- [Trodden](https://github.com/pzzaworks/trodden) - An open-source Rust CLI that reads coding agent session logs and gives each new session the requests and answers of earlier ones, a map of the files they needed most, and the right path or command after a wrong guess.
+- [Unsaid](https://github.com/pzzaworks/unsaid) - An open-source Rust CLI that carries what a user told earlier coding agent sessions into later ones, word for word, and lists what an agent decided that the user never stated.
 - [UsageLoop](https://github.com/benthompsondev/usageloop) - Windows and Linux app that tracks Codex usage and schedules the first request of each five-hour window after checking the current reset time and weekly allowance.
 - [WhoDB](https://github.com/clidey/whodb) - An AI-powered data explorer for various databases.
 - [Wren AI](https://getwren.ai/oss) - An open-source SQL AI Agent that allows users to get results and insights by asking questions without writing SQL.
