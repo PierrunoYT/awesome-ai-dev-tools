@@ -2094,6 +2094,7 @@ MCP servers, skills, plugins, context tools, and workflow frameworks that extend
 - [Repowise](https://github.com/repowise-dev/repowise) - An open-source codebase intelligence tool for AI coding agents that indexes repos into dependency graphs, git history, auto-generated docs, and architectural decisions via 7 MCP tools.
 - [RulesFile](https://rulesfile.com/) - A free browser-based generator for AGENTS.md, CLAUDE.md, Cursor .mdc rules, and Copilot instructions, with ready-made rules per tech stack and no sign-up.
 - [Runheed](https://runheed.com/) - A remote MCP server and error tracker where Claude Code, Cursor, and Codex read production errors with stack traces, fix the code, and mark them resolved. Paid hosted service (7-day trial).
+- [Scavenger Security Labs](https://api.leanupjs.org/docs) - A remote MCP server and paid pay-per-call x402 security API that checks npm/PyPI packages, MCP manifests, URLs/domains (SSRF, phishing, DNS takeover), EVM/Solana tokens, smart-contract hooks, and wallets.
 - [SeaGOAT](https://kantord.github.io/SeaGOAT/latest/) - A local semantic codebase search tool that uses vector embeddings for context-aware code search.
 - [Seedream MCP](https://github.com/AceDataCloud/SeedreamMCP) - Lets coding agents split a reference image into positioned PNG layers for editable assets and retrieve the result by task ID. Image processing uses the metered Seedream API.
 - [Serena](https://github.com/oraios/serena) - An open-source coding agent toolkit that gives LLMs semantic, LSP-based code retrieval and editing tools through MCP.
