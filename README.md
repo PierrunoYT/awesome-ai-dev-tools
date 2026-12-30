@@ -2005,6 +2005,7 @@ AI assistants that bridge to messaging platforms and other interfaces.
 - [ClawWork](https://github.com/HKUDS/ClawWork) - OpenClaw as your AI coworker.
 - [CoPaw](https://github.com/agentscope-ai/CoPaw) - Personal AI assistant.
 - [ghostclaw](https://github.com/b1rdmania/ghostclaw) - AI agent that lives on your computer and works for you.
+- [HatchAI](https://github.com/HatcherLabs/HatchAI) - Local-first assistant with Windows and Android clients that groups duplicate GitHub issues, drafts replies offline, and remembers approved project rules.
 - [hermes-agent](https://github.com/NousResearch/hermes-agent) - Agent that grows with you.
 - [ironclaw](https://github.com/nearai/ironclaw) - OpenClaw-inspired implementation in Rust focused on privacy and security.
 - [lemon](https://github.com/z80dev/lemon) - Local-first assistant and coding agent system.
