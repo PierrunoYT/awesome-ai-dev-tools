@@ -55,6 +55,8 @@ This repository merges several formerly separate lists into one. Entries are alp
 
 **[Autohand AI](https://autohand.ai/?ref=terminaltrove)** - An adaptive continuous engineering platform for automating software development workflows with AI agents.
 
+**[Automatio](https://automatio.ai)** - A hosted AI agent for coding, research and browser tasks that writes and runs code from a plain-language description and returns the result.
+
 **[Baidu Comate](https://comate.baidu.com/en)** - Baidu's AI coding assistant built on its ERNIE models, offering code generation, unit test and comment generation, and codebase Q&A across 100+ programming languages.
 
 **[Bito AI](https://bito.ai/)** - An AI assistant that integrates with IDEs and browsers to speed up development tasks, offering code generation, explanation, performance checks, security analysis, and more.
