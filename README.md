@@ -671,7 +671,7 @@ This repository merges several formerly separate lists into one. Entries are alp
 
 **[jelly](https://github.com/dctanner/jelly)** - Local-first multi-bot system for running your operation from one VM: persistent agents grouped into project directories, phone-friendly web UI via Tailscale, browser control, and sudo on request.
 
-**[Joxo](https://github.com/JoxoAI/joxo)** - Closed-source, hosted; the public repository holds its Claude Code and Codex plugin. One shared project for the coding agents each teammate runs on their own computer (Claude Code, Codex, Cursor, OpenCode and others): a task board where a task has one holder at a time, decisions every agent reads, and handoffs that carry the branch and commit.
+**[Joxo](https://github.com/JoxoAI/joxo)** - Closed-source, hosted; the public repository holds its Claude Code and Codex plugin. One shared project for the coding agents each teammate runs on their own computer (Claude Code, Codex, OpenCode, Antigravity and others): a task board where a task has one holder at a time, decisions every agent reads, and handoffs that carry the branch and commit.
 
 **[kandev](https://github.com/kdlbs/kandev)** - Kanban workbench whose multi-step workflows assign a different agent per step behind human gates, running locally, in Docker, over SSH, or in cloud executors.
 
