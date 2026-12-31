@@ -2172,6 +2172,7 @@ Prompt-to-app and prompt-to-site builders, plus design-to-code and UI generators
 - [Massvai](https://massvai.com/) - An AI app builder whose coding agent turns a prompt into a full-stack Next.js + TypeScript app with live preview, Supabase auth/database setup, GitHub sync, and one-click Vercel deployment; the generated code is exportable.
 - [Memex](https://memex.tech/) - A desktop AI tool (for Mac, Linux, and Windows) that transforms natural language into working applications across any stack.
 - [Modaal](https://modaal.dev/) - A Mac app that builds native iOS and Android apps in SwiftUI and Jetpack Compose with your own AI coding agent, starting from a PRD and a per-feature spec you approve.
+- [Mova UI](https://mova-ui.com/) - Open-source (MIT) library of 220+ interactive React motion components and View Transitions effects with an offline source-copy CLI and Agent Skill (`skills/mova-ui/SKILL.md`) for Claude Code, Cursor, and Codex.
 - [Newly](https://newly.app/) - AI app builder for creating native iOS and Android apps from natural-language prompts.
 - [Onlook](https://github.com/onlook-dev/onlook) - An open-source visual editor for React and Tailwind apps where you design in the browser and AI writes the code.
 - [OpenMagic](https://github.com/Kalmuraee/OpenMagic) - An AI-powered coding toolbar for any web app that captures element context, previews diffs, and applies approved changes through a reverse proxy.
