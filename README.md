@@ -2349,6 +2349,7 @@ SQL and database assistants, shell and Git helpers, agent-building frameworks, p
 - [SQLAI.ai](https://www.sqlai.ai/) - An AI tool for SQL query generation, optimization, and explanation, with the ability to train on database schemas.
 - [SuperAGI](https://superagi.com/) - An open-source platform for building and managing LLM-based agents.
 - [TEXT2SQL.AI](https://www.text2sql.ai/) - An AI tool for SQL query translation and explanation.
+- [The Late Edition](https://lidnight.app/en/intel/) - Free, no-signup changelog and breaking-change tracker for AI coding CLIs (Claude Code, OpenAI Codex, Gemini CLI, OpenCode, GitHub Copilot CLI) and provider pricing, limits, and deprecations, updated every 6 hours from primary release notes with RSS, OPML, and llms.txt feeds.
 - [TinyTools](https://tinytools-smoky.vercel.app/) - A collection of free browser-based developer utilities including an AI Cost Calculator for comparing LLM pricing, an AI Robots.txt Generator for LLM crawlers, an AI Content Disclosure Generator (EU AI Act Article 50 compliant), an AI Background Remover that runs locally via WebAssembly, plus OG image, favicon, color palette, and SEO meta tag generators. No signup, open source.
 - [UsageLoop](https://github.com/benthompsondev/usageloop) - Windows and Linux app that tracks Codex usage and schedules the first request of each five-hour window after checking the current reset time and weekly allowance.
 - [WhoDB](https://github.com/clidey/whodb) - An AI-powered data explorer for various databases.
