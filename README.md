@@ -695,6 +695,8 @@ This repository merges several formerly separate lists into one. Entries are alp
 
 **[kodo](https://github.com/ikamensh/kodo)** - Directs agents through work cycles where a separate agent independently verifies each result. Claude Code, Codex, Gemini CLI.
 
+**[Lair](https://github.com/elitekid/lair)** - Desktop app that runs Codex and Claude Code side by side in separate Git worktrees and lets you review diffs or continue a session from your phone.
+
 **[lalph](https://github.com/tim-smart/lalph)** - Orchestrator driven by whichever source of issues you point it at.
 
 **[lemon](https://github.com/z80dev/lemon)** - Local-first assistant and coding agent runtime.
