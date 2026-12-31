@@ -2298,6 +2298,7 @@ AI code review, test generation, QA, security scanning, documentation, debugging
 - [Test Gru](https://gru.ai/) - Provides enterprise-level unit test automation services.
 - [Testim](https://www.testim.io/) - An AI-based test automation platform for creating stable end-to-end tests for web applications, with AI to improve locators and reduce maintenance.
 - [Traceloop](https://traceloop.com/) - A tool that uses OpenTelemetry tracing data with generative AI to improve system reliability.
+- [Treecreeper](https://github.com/treecreeper-dev/check) - Keeps a dated change history of public agent skills and MCP servers, with security reviews of changes, and reports when one you use has changed. The history and reviews are a hosted service; the client is MIT.
 - [Trelent](https://trelent.net/) - A VS Code extension for generating docstrings using proprietary AI models.
 - [Tusk](https://usetusk.ai/) - An AI test generation tool that writes unit and integration tests for pull requests and catches edge cases before merge.
 - [VibeShield](https://github.com/zColdWater/vibeshield-cli) - A zero-dependency CLI and web security scanner that checks AI-built web apps for exposed client secrets, Supabase and Firebase misconfigurations, and missing security headers.
