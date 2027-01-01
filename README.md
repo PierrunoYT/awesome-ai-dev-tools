@@ -1122,6 +1122,8 @@ Managed services that give agents on-demand isolated environments through an API
 
 **[Buddy Sandboxes](https://buddy.works/sandboxes)** - Isolated Ubuntu machines in the Buddy.Works cloud with a persistent 50 GB disk, passwordless sudo, Docker, snapshots, and public endpoints, controlled through a CLI, REST API, MCP server, and TypeScript SDK.
 
+**[ChronoVM](https://chronovm.com/)** - Bare-metal AMD Zen 5 Linux 6.12 KVM microVMs for parallel AI agent swarms, with ~12.5 ms public TTI, 11.45 ms live memory+disk CoW forks, 50 ms 3-way Merkle merges, elastic 1–32 vCPU scaling, $0/hr idle freeze, Python/TypeScript SDKs, and hosted Streamable HTTP MCP.
+
 **[Cloudflare Sandbox SDK](https://sandbox.cloudflare.com/)** - Run commands, manage files, and expose services in isolated Linux environments from Cloudflare Workers, using Containers that each run in their own VM and Durable Objects for sandbox identity.
 
 **[CodeSandbox SDK](https://codesandbox.io/sdk)** - Programmable, persistent development environments for coding-agent workflows.
