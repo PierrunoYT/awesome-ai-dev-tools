@@ -687,6 +687,8 @@ This repository merges several formerly separate lists into one. Entries are alp
 
 **[Joxo](https://github.com/JoxoAI/joxo)** - Closed-source, hosted; the public repository holds its Claude Code and Codex plugin. One shared project for the coding agents each teammate runs on their own computer (Claude Code, Codex, OpenCode, Antigravity and others): a task board where a task has one holder at a time, decisions every agent reads, and handoffs that carry the branch and commit.
 
+**[Kanban Code](https://github.com/langwatch/kanban-code)** - Open-source kanban board for macOS, and for Windows when built from source. Each card links a Claude Code session with its git worktree, terminal, and GitHub pull request, and moves between columns as the session works, waits, or opens a pull request.
+
 **[Kanban Pro](https://goodguyapps.com/)** - Closed-source, free desktop board for macOS, Windows, and Linux that stores each ticket as a Markdown file. Agents run in per-ticket terminals or headlessly when a card enters a column, and choose the next column from a list you set; runs share the board folder rather than separate worktrees. Claude Code, Codex, Cursor Agent, OpenCode, and others.
 
 **[kandev](https://github.com/kdlbs/kandev)** - Kanban workbench whose multi-step workflows assign a different agent per step behind human gates, running locally, in Docker, over SSH, or in cloud executors.
