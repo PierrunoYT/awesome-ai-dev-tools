@@ -847,6 +847,8 @@ This repository merges several formerly separate lists into one. Entries are alp
 
 **[ORCH](https://github.com/oxgeneral/ORCH)** - CLI runtime managing agents as typed teams with an explicit state machine and goals. Claude Code, Codex, Cursor.
 
+**[Orchbee](https://github.com/i-need-token/orchbee)** - Desktop app, terminal UI and CLI that run Claude Code, Codex, Antigravity CLI and other coding agents side by side, on this machine and on others over SSH, showing which one waits, works or is done; an agent can start and direct others. Windows, macOS, Linux; MIT.
+
 **[Orchestrator](https://github.com/zachealy1/orchestrator)** - MIT-licensed macOS workspace connecting Codex execution with Kanban tasks, subagent inspection, repository browsing, and local code review; public beta for macOS 15+ using the user's own supported Codex account.
 
 **[Orchestrator.inc](https://github.com/OrchestratorInc/agent-orchestrator)** - Desktop workspace that runs and supervises teams of coding agents from planning to merge: project-aware orchestration splits work into workers with isolated workspaces, tracked on a live Kanban with PRs, CI, and review, plus iPhone and Android apps. Claude Code, Codex, and 30+ harnesses.
