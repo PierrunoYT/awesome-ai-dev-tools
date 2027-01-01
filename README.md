@@ -2045,6 +2045,7 @@ MCP servers, skills, plugins, context tools, and workflow frameworks that extend
 - [APIMaster MCP](https://github.com/apimaster-ai/apimaster-mcp) - Lets a coding agent generate images and short videos for a project, then check render status by task ID.
 - [Archon](https://archon.diy/) - An open-source harness builder for AI coding that makes agent workflows deterministic and repeatable.
 - [AssetFeed](https://github.com/assetfeed/claude-plugins) - Claude Code plugin with an AI text check skill for English text, an image OCR skill and the AssetFeed MCP server; uses an AssetFeed API key.
+- [Black Label Browser](https://github.com/mthburnsbarber-web/black-label-plugins/tree/main/black-label-browser) - An MIT-licensed MCP server for macOS that runs coding agents' web tasks in a hidden Chromium or WebKit with its own profile, mouse and keyboard.
 - [Browser Use](https://browser-use.com/) - An open-source Python library for building AI browser agents, with a hosted cloud of stealth browsers and an agent API.
 - [BurnRate](https://getburnrate.io) - Local-first AI coding cost analytics. Tracks Claude Code, Cursor, Codex, Copilot, Windsurf, Cline, and Aider. Cost breakdowns, 23 optimization rules, rate limit monitoring, provider comparison, and PDF reports.
 - [Casulo](https://github.com/PDvSilva/casulo) - Local MCP server that lets coding agents search, read and add UI components: 158 free MIT components, 24 in plain HTML and 134 in React.
