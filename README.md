@@ -2112,6 +2112,7 @@ MCP servers, skills, plugins, context tools, and workflow frameworks that extend
 - [Tree Ring Memory](https://github.com/TerminallyLazy/Tree-Ring-Memory) - Local-first memory lifecycle framework for AI coding agents with Rust CLI/TUI, SQLite/FTS recall, forgetting, audit, and adapter hooks.
 - [UI Verify](https://uiverify.ai/) - Visual testing for coding agents: the agent sees screenshot diffs of its UI changes over MCP, from your existing Storybook, Playwright or Vitest tests.
 - [usage](https://github.com/aqua5230/usage) - A macOS menu bar and Windows system tray app that monitors Claude Code, Codex, and Antigravity quota, with burn rate estimates and locally generated usage reports.
+- [VideoTranslator.org MCP](https://videotranslator.org/docs/mcp) - Hosted Streamable HTTP MCP server (`https://videotranslator.org/mcp`) with OAuth 2.1 and 14 tools for automated video transcription, 31-language subtitle translation, burned-in MP4 rendering, and AI dubbing for media up to 2 hours; includes 100 starter credits and pay-as-you-go packs from $2.
 - [workkit](https://github.com/ITW-Creative-Works/workkit) - Claude Code plugin that runs GitHub Issues as the work pipeline: each issue moves through labeled stages from spec to ship, worker subagents write code and tests while a verifier reviews the diff blind, and hooks block a commit until the full test suite passes.
 - [Zumpo Docs MCP](https://docs.zumpo.io/mcp-server) - Read-only MCP server that lets coding agents search and retrieve social publishing API reference pages without workspace credentials.
 
