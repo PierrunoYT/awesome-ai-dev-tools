@@ -1238,6 +1238,8 @@ Open-source runtimes you operate on your own hardware or cloud.
 
 **[Kubernetes Agent Sandbox](https://github.com/kubernetes-sigs/agent-sandbox)** - Kubernetes APIs for agent workloads with pluggable isolation backends such as gVisor and Kata.
 
+**[Kuasar Sandbox](https://github.com/kuasar-sandbox/kuasar-sandbox)** - Self-hosted microVMs that pause and resume agent workloads with process memory and files intact.
+
 **[llm-sandbox](https://github.com/vndee/llm-sandbox)** - Python library that runs LLM-generated code in Docker, Kubernetes, or Podman with configurable security.
 
 **[LocalSandbox](https://github.com/coplane/localsandbox)** - Python SDK with a SQLite-backed virtual filesystem for running bash and Python.
