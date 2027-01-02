@@ -299,6 +299,8 @@ This repository merges several formerly separate lists into one. Entries are alp
 
 **[Rubberduck](https://github.com/rubberduck-ai/rubberduck-vscode)** - An open-source chat assistant for the Visual Studio Code sidebar.
 
+**[Saetta AI Code](https://saettaai.com/code.html)** - A coding agent for the terminal and VS Code that shows every change as a diff. It reads AGENTS.md, uses MCP servers, and can put the files of the last task back. Closed source, with a paid plan.
+
 **[Smol Developer](https://github.com/smol-ai/developer)** - A CLI agent that generates entire repositories from a prompt, using OpenAI and Anthropic.
 
 **[Sourcegraph Cody](https://sourcegraph.com/cody)** - An AI assistant with deep codebase understanding, offering chat, refactoring, and code generation with enterprise features.
