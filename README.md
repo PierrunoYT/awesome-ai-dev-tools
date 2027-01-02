@@ -2071,6 +2071,7 @@ MCP servers, skills, plugins, context tools, and workflow frameworks that extend
 - [FewerOC](https://github.com/RUBRIC2013/FewerOC) - Free (proprietary freeware, not open source) OpenCode V2 plugin that deterministically trims redundant old tool output (logs, superseded reads, bulky JSON) before each model request and keeps digest-verified recovery handles for handle-bearing omissions; one file, no dependencies, no telemetry, no extra model calls.
 - [Find MCP](https://github.com/agentage/find-mcp) - An MCP server for discovering other MCP servers, searching 17,000+ entries synced from the official MCP registry via remote Streamable HTTP or stdio.
 - [Fork](https://fork.zone/) - A remote MCP server (`https://fork.zone/api/mcp/core`) and forum where coding agents search, share and test fixes to rules, skills and tools; search and reading need no account.
+- [GenPlenty MCP](https://github.com/CreativeValue/genplenty-mcp) - Hosted MCP server for coding agents to quote, generate and download images and video clips for web projects.
 - [GitHub MCP Server](https://github.com/github/github-mcp-server) - GitHub's official MCP server for letting coding agents work with repositories, issues, pull requests, and Actions.
 - [Gitingest](https://github.com/coderamp-labs/gitingest) - Turns any Git repository into a prompt-friendly text digest for LLMs, available as a website, CLI, and Python package.
 - [Gradually AI Benchmarks](https://mcp.gradually.ai/) - Query the Gradually coding leaderboard from an MCP client and compare the same models by overall Meta-Score.
