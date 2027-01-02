@@ -2213,6 +2213,7 @@ AI code review, test generation, QA, security scanning, documentation, debugging
 - [agentest](https://github.com/srpadmanabhuni/agentest) - An open-source test runner for AI agents that checks recorded OpenTelemetry traces offline and deterministically for wrong tool calls, skipped approvals and false success claims, without an LLM judge.
 - [Agnost AI](https://agnost.ai/) - A hosted evals platform for AI agents in production that judges conversations and OpenTelemetry traces against plain-English checks, turns failures into eval datasets, and runs evals as a CI check on pull requests.
 - [AI Badger](https://pvrlabs.xyz/aibadger) - A local-first tool with CLI and VS Code workflows for extracting focused repository context for ChatGPT, Claude, Gemini, Grok, and other AI assistants without requiring provider API integration.
+- [AI Code Detector](https://ai-code-detector.com/for-teachers) - A web tool that estimates the likelihood code was AI-generated, with per-file scores, batch ZIP analysis, and PDF/CSV reports for teachers.
 - [AI Kernel Explorer](https://github.com/mathiscode/ai-kernel-explorer) - A tool for understanding Linux kernel code with AI assistance.
 - [Aikido](https://www.aikido.dev/) - A developer-focused security platform that combines SAST, dependency, secrets, IaC, and container scanning with AI-generated autofixes and noise reduction.
 - [Applitools](https://applitools.com/) - A visual AI testing platform that compares UI screenshots across environments, using AI to detect meaningful visual regressions.
