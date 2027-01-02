@@ -461,6 +461,8 @@ This repository merges several formerly separate lists into one. Entries are alp
 
 **[automata](https://github.com/sentientwave/automata)** - Matrix-native workspace where Temporal-backed durable workflows survive restarts and keep long tasks moving.
 
+**[Automater Desktop](https://automater.ai/desktop/)** - Desktop workspace for coding agents such as Claude Code and Codex, with a searchable session library, terminals, a browser, notes, a task board, and a view of remote machines, WSL and Docker. Closed source, free version available.
+
 **[AX](https://github.com/google/ax)** - Google's declarative runtime for running autonomous agent workloads at cluster scale: Kubernetes-style task specs, sandboxed workspaces, and network fencing.
 
 **[babyagi3](https://github.com/yoheinakajima/babyagi3)** - A minimal AI agent you configure once, then run through natural language. _(last commit 2026-03)_
